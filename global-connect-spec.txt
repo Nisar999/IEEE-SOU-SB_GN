@@ -1,0 +1,142 @@
+PROJECT: IEEE SOU SB Global Connect
+
+TYPE:
+3D interactive alumni visualization platform
+
+GOAL:
+Display global alumni on a 3D globe with a cinematic zoom-out intro animation starting from Silver Oak University.
+
+---
+
+CORE EXPERIENCE:
+
+1. INTRO ANIMATION:
+
+* Start camera at:
+  lat: 23.1077
+  lng: 72.5936
+  altitude: 0.5
+
+* Animate:
+  → India view (altitude ~2)
+  → Global view (altitude ~3)
+
+* After animation:
+
+  * Enable interaction
+  * Show UI
+  * Render alumni points
+
+---
+
+TECH STACK:
+
+Frontend:
+
+* React (Vite)
+* Tailwind CSS
+* react-globe.gl
+
+Backend:
+
+* Firebase Firestore
+
+---
+
+DATA MODEL:
+
+alumni:
+
+* id
+* name
+* profilePhoto
+* company
+* occupation
+* graduationYear
+* branch
+* country
+* city
+* lat
+* lng
+* linkedin
+* skills[]
+* mentorAvailable (boolean)
+
+---
+
+FEATURES:
+
+USER SIDE:
+
+* Globe visualization
+* Search (name/company/country)
+* Filters:
+
+  * Country
+  * Graduation Year
+  * Skills
+* Clickable alumni cards
+* Dark/light mode
+
+ADMIN SIDE:
+
+* Add alumni
+* Edit alumni
+* Delete alumni
+* Firebase integration
+
+---
+
+UI DESIGN:
+
+Colors:
+
+* Primary: #00629B (IEEE Blue)
+
+Dark Mode:
+
+* Background: #0A192F
+
+Style:
+
+* Glassmorphism
+* Smooth animations
+* Clean minimal UI
+
+---
+
+GLOBE BEHAVIOR:
+
+* Use react-globe.gl
+* Points glow in IEEE blue
+* Hover tooltip
+* Click opens side panel
+
+---
+
+PERFORMANCE:
+
+* Lazy load globe
+* Optimize rendering
+* Maintain smooth FPS
+
+---
+
+DELIVERABLE:
+
+* Complete working app
+* Clean folder structure
+* Reusable components
+* Dummy dataset
+
+---
+
+INSTRUCTIONS:
+
+1. Setup project
+2. Install dependencies
+3. Build Globe component first
+4. Implement animation
+5. Add UI + filters
+6. Add admin panel
+7. Connect Firebase

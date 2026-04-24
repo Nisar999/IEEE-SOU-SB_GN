@@ -1,0 +1,842 @@
+[
+  {
+    "name": "Milap Bhanderi",
+    "city": "Nova Scotia",
+    "country": "Canada",
+    "lat": 61.0666922,
+    "lng": -107.991707,
+    "company": "IBM",
+    "role": "people manager at IBM Canada",
+    "linkedin": "https://www.linkedin.com/in/milap-bhanderi"
+  },
+  {
+    "name": "Hardik Galchar",
+    "city": "Pune",
+    "country": "India",
+    "lat": 22.3511148,
+    "lng": 78.6677428,
+    "company": "PwC",
+    "role": "Associate Consultant at  PwC India",
+    "linkedin": "https://www.linkedin.com/in/hardik-galchar-5a463316b"
+  },
+  {
+    "name": "Mahipalsinh Dabhi",
+    "city": "Ontario",
+    "country": "Canada",
+    "lat": 51.2538,
+    "lng": -85.3232,
+    "company": "Unknown",
+    "role": "Unknown",
+    "linkedin": "https://www.linkedin.com/in/mahipal98"
+  },
+  {
+    "name": "Smit Patel",
+    "city": "",
+    "country": "Unknown",
+    "lat": 0.0,
+    "lng": 0.0,
+    "company": "Unknown",
+    "role": "Unknown",
+    "linkedin": "unknown"
+  },
+  {
+    "name": "Harsh Thakkar",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "MarkInfinity",
+    "role": "Founder at MarkInfinity",
+    "linkedin": "https://www.linkedin.com/in/harsh-thakkar-76022414b"
+  },
+  {
+    "name": "Samyak Vora",
+    "city": "",
+    "country": "Unknown",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "company": "NYU langone Health",
+    "role": "IT Project Coordinator at NYU langone Health",
+    "linkedin": "https://www.linkedin.com/in/samyakvora"
+  },
+  {
+    "name": "Kartik Derasari",
+    "city": "",
+    "country": "Unknown",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "company": "Persistent Systems",
+    "role": "Solutions Engineering Lead - Google Cloud & Applied AISolutions Engineering Lead - Google Cloud & Applied AI at Persistent Systems",
+    "linkedin": "https://www.linkedin.com/in/kartikderasari"
+  },
+  {
+    "name": "Ferin Patel",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "HDFC Bank",
+    "role": "Assistant Manager at HDFC Bank",
+    "linkedin": "https://www.linkedin.com/in/pferin"
+  },
+  {
+    "name": "Maitri Patel",
+    "city": "",
+    "country": "Unknown",
+    "lat": 56.1304,
+    "lng": -106.3468,
+    "company": "Lakehead university",
+    "role": "Student At Lakehead university",
+    "linkedin": "https://www.linkedin.com/in/maitri-patel-41944a191"
+  },
+  {
+    "name": "Sonket sarkar",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Tata Consultancy Services",
+    "role": "System Engineer at Tata Consultancy Services",
+    "linkedin": "https://www.linkedin.com/in/sonket-sarkar-b5568815a"
+  },
+  {
+    "name": "priyanshi patel",
+    "city": "",
+    "country": "Unknown",
+    "lat": 56.1304,
+    "lng": -106.3468,
+    "company": "Space-O Technologies",
+    "role": "Quality Analyst at Space-O Technologies",
+    "linkedin": "https://www.linkedin.com/in/priyanshi-patel-556a0419a"
+  },
+  {
+    "name": "umangi shah",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Unknown",
+    "role": "Graphic Designer Vogue commerical venture",
+    "linkedin": "https://www.linkedin.com/in/umangishah14"
+  },
+  {
+    "name": "nirali gandhi",
+    "city": "Pune",
+    "country": "India",
+    "lat": 18.5204,
+    "lng": 73.8567,
+    "company": "OpenXcell Technolabs",
+    "role": "Associate Software Developer at OpenXcell Technolabs",
+    "linkedin": "https://www.linkedin.com/in/niraligandhi"
+  },
+  {
+    "name": "Raina Raval",
+    "city": "",
+    "country": "Unknown",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "company": "Unknown",
+    "role": "Unknown",
+    "linkedin": "https://www.linkedin.com/in/raina-raval-747ab8206"
+  },
+  {
+    "name": "Parth Patel",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Enfochips",
+    "role": "Software Engineer at Enfochips",
+    "linkedin": "https://www.linkedin.com/in/parth-patel-09364b198"
+  },
+  {
+    "name": "Akshat Suthar",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Unknown",
+    "role": "\"",
+    "linkedin": "https://www.linkedin.com/in/akshat-suthar-510ba816a"
+  },
+  {
+    "name": "Miral Songhela",
+    "city": "Noida",
+    "country": "India",
+    "lat": 28.5355,
+    "lng": 77.391,
+    "company": "Adda247",
+    "role": "Associate Director at Adda247",
+    "linkedin": "https://www.linkedin.com/in/miral-songhela"
+  },
+  {
+    "name": "Dinkal Panchal",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 22.3511148,
+    "lng": 78.6677428,
+    "company": "NexusLink Services India Pvt Ltd",
+    "role": "Business Analyst Scrum MasterBusiness Analyst Scrum Master at NexusLink Services India Pvt Ltd",
+    "linkedin": "https://www.linkedin.com/in/dinkalpanchal48"
+  },
+  {
+    "name": "Khushi Sachade",
+    "city": "",
+    "country": "Unknown",
+    "lat": 37.0902,
+    "lng": -95.7129,
+    "company": "Arizona State University",
+    "role": "Graduate Teaching Assistant at Arizona State University",
+    "linkedin": "https://www.linkedin.com/in/khushi-sachade"
+  },
+  {
+    "name": "Kunjan Bhavsar",
+    "city": "",
+    "country": "Unknown",
+    "lat": 56.1304,
+    "lng": -106.3468,
+    "company": "Pita Factory",
+    "role": "Food Attendant at Pita Factory",
+    "linkedin": "https://www.linkedin.com/in/bkunjan"
+  },
+  {
+    "name": "Aniket Ahir",
+    "city": "",
+    "country": "Unknown",
+    "lat": 37.0902,
+    "lng": -95.7129,
+    "company": "Arizona State University",
+    "role": "Research Assistant - Living Repository at Arizona State University",
+    "linkedin": "https://www.linkedin.com/in/aniketahir"
+  },
+  {
+    "name": "HEMLATA ADTANI",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Unknown",
+    "role": "Software Engineer - Tridhya Tech Limited",
+    "linkedin": "https://www.linkedin.com/in/hemlata-adtani-41860315a"
+  },
+  {
+    "name": "Darsh Patel",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Argusof",
+    "role": "Programmer Analyst at Argusof",
+    "linkedin": "https://www.linkedin.com/in/darshpatel981"
+  },
+  {
+    "name": "Akshat Ramani",
+    "city": "",
+    "country": "Unknown",
+    "lat": 56.1304,
+    "lng": -106.3468,
+    "company": "Unknown",
+    "role": "Unknown",
+    "linkedin": "https://www.linkedin.com/in/akshatramani"
+  },
+  {
+    "name": "Nihal Shah",
+    "city": "",
+    "country": "Unknown",
+    "lat": 0.0,
+    "lng": 0.0,
+    "company": "Azilen Technologies",
+    "role": "Associate Software engineer at Azilen Technologies",
+    "linkedin": "https://www.linkedin.com/search/results/all"
+  },
+  {
+    "name": "Maharsh Patel",
+    "city": "Gurugram",
+    "country": "India",
+    "lat": 28.4595,
+    "lng": 77.0266,
+    "company": "Adda247",
+    "role": "SDE-1 at Adda247",
+    "linkedin": "https://www.linkedin.com/in/themaharshpatel"
+  },
+  {
+    "name": "Prit Thakkar",
+    "city": "",
+    "country": "Unknown",
+    "lat": 37.0902,
+    "lng": -95.7129,
+    "company": "Software Architech Inc.",
+    "role": "Software Developer Software Developer at Software Architech Inc.",
+    "linkedin": "https://www.linkedin.com/in/thakkarpritt"
+  },
+  {
+    "name": "BHAVIK CHOPRA",
+    "city": "NewYork",
+    "country": "United States",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "company": "Metropolitan Transportation Authority",
+    "role": "Data Analyst at Metropolitan Transportation Authority",
+    "linkedin": "https://www.linkedin.com/in/jbhavik70"
+  },
+  {
+    "name": "Vrushti Shah",
+    "city": "Ahmdebad",
+    "country": "Unknown",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Cygnet.One",
+    "role": "Associate Business Analyst at Cygnet.One",
+    "linkedin": "https://www.linkedin.com/in/vrushti-shah-4681951ab"
+  },
+  {
+    "name": "Vraj patel",
+    "city": "",
+    "country": "Unknown",
+    "lat": 56.1304,
+    "lng": -106.3468,
+    "company": "Intuit",
+    "role": "Full Stack Developer at Intuit",
+    "linkedin": "https://www.linkedin.com/in/vrajpatel1411"
+  },
+  {
+    "name": "Abhay Pisharodi",
+    "city": "Gandhinagar",
+    "country": "India",
+    "lat": 23.2156,
+    "lng": 72.6369,
+    "company": "Unknown",
+    "role": "Artificial Intelligence Intern Sahana System Limited",
+    "linkedin": "https://www.linkedin.com/in/abhay-pisharodi-26a985214"
+  },
+  {
+    "name": "MIDHUN NAIR",
+    "city": "New Delhi",
+    "country": "India",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "company": "Krish technoliges",
+    "role": "Software Developer at Krish technoliges",
+    "linkedin": "https://www.linkedin.com/in/itsmidhunnair"
+  },
+  {
+    "name": "Bhanudatsinh Jhala",
+    "city": "Noida",
+    "country": "India",
+    "lat": 28.5355,
+    "lng": 77.391,
+    "company": "Viitor Cloud Technologies",
+    "role": "Software Engineer at Viitor Cloud Technologies",
+    "linkedin": "https://www.linkedin.com/in/bhanudatsinh"
+  },
+  {
+    "name": "Akhil Paloli",
+    "city": "Noida",
+    "country": "India",
+    "lat": 28.5355,
+    "lng": 77.391,
+    "company": "Hitech Digital Solutions",
+    "role": "Prompt EngineerPrompt Engineer at Hitech Digital Solutions",
+    "linkedin": "https://www.linkedin.com/in/paloliakhilr"
+  },
+  {
+    "name": "Hotri Trivedi",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 22.3511148,
+    "lng": 78.6677428,
+    "company": "Entrepreneurship Development Institute of",
+    "role": "Student at Entrepreneurship Development Institute of India",
+    "linkedin": "https://www.linkedin.com/in/hotri-trivedi-719169215"
+  },
+  {
+    "name": "Yukta Suthar",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Simform",
+    "role": "DevOps Engineer at Simform",
+    "linkedin": "https://www.linkedin.com/in/yuktasuthar"
+  },
+  {
+    "name": "DARSHIL GABANI",
+    "city": "",
+    "country": "Unknown",
+    "lat": 56.1304,
+    "lng": -106.3468,
+    "company": "BiztechCS",
+    "role": "Software Engineer Mobile Intern at BiztechCS",
+    "linkedin": "https://www.linkedin.com/in/darshilgabani"
+  },
+  {
+    "name": "Divya Shah",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Enignova",
+    "role": "Unity Developer & XR Consultant at Enignova",
+    "linkedin": "https://www.linkedin.com/in/divya-shah-2287021aa"
+  },
+  {
+    "name": "Divyesh Patel",
+    "city": "",
+    "country": "Unknown",
+    "lat": 37.0902,
+    "lng": -95.7129,
+    "company": "Unknown",
+    "role": "Artificial Intelligence Intern Sahana System Limited",
+    "linkedin": "https://www.linkedin.com/in/thedivyeshpatel"
+  },
+  {
+    "name": "Jeel Vekariya",
+    "city": "Surat",
+    "country": "India",
+    "lat": 21.1702,
+    "lng": 72.8311,
+    "company": "Red And White Multimedia Education",
+    "role": "Cyber Security Instructor at Red And White Multimedia Education",
+    "linkedin": "https://www.linkedin.com/in/jeel-vekariya-9a4204212"
+  },
+  {
+    "name": "Amaan Hamid",
+    "city": "",
+    "country": "Unknown",
+    "lat": -25.2744,
+    "lng": 133.7751,
+    "company": "University of Adelaide",
+    "role": "Student at University of Adelaide",
+    "linkedin": "https://www.linkedin.com/in/amaan-hamid-970973214"
+  },
+  {
+    "name": "ABHI KEVADIYA",
+    "city": "",
+    "country": "Unknown",
+    "lat": 56.1304,
+    "lng": -106.3468,
+    "company": "Indiana University Residential Programs and Services",
+    "role": "Resident Assistant at Indiana University Residential Programs and Services",
+    "linkedin": "https://www.linkedin.com/in/abhikevadiya"
+  },
+  {
+    "name": "Abhay Pisharodi",
+    "city": "",
+    "country": "Unknown",
+    "lat": 0.0,
+    "lng": 0.0,
+    "company": "IIT Gandhinagar",
+    "role": "Artificial Intelligence Intern Sahana System Limited, student at IIT Gandhinagar",
+    "linkedin": "https://www.linkedin.com/in/abhayvg"
+  },
+  {
+    "name": "Siddh Bhavsar",
+    "city": "Valsad",
+    "country": "India",
+    "lat": 20.5992,
+    "lng": 72.9342,
+    "company": "1Rivet",
+    "role": "BA intern at 1Rivet",
+    "linkedin": "https://www.linkedin.com/in/siddh-bhavsar-3847061b4"
+  },
+  {
+    "name": "Jeel Vekariya",
+    "city": "Surat",
+    "country": "India",
+    "lat": 21.1702,
+    "lng": 72.8311,
+    "company": "Red And White Multimedia Education",
+    "role": "Cyber Security Instructor at Red And White Multimedia Education",
+    "linkedin": "https://www.linkedin.com/in/jeel-vekariya"
+  },
+  {
+    "name": "Patel Om Sandipbhai",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Xavoc Technocrats Pvt. Ltd.",
+    "role": "Project Intern at Xavoc Technocrats Pvt. Ltd.",
+    "linkedin": "https://www.linkedin.com/in/om-patel-311083232"
+  },
+  {
+    "name": "Rushi Prajapati",
+    "city": "",
+    "country": "Unknown",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "company": "Sahana System Limited",
+    "role": "Al Technology - Delivery & Support Engineer at Sahana System Limited",
+    "linkedin": "https://www.linkedin.com/in/rushi-prajapati12"
+  },
+  {
+    "name": "Gautam Patidar",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Unknown",
+    "role": "InfoSec Compliance Associate Consultant",
+    "linkedin": "https://www.linkedin.com/in/gautam-patidar-86811b215"
+  },
+  {
+    "name": "Parth Panchal",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Unknown",
+    "role": "Unknown",
+    "linkedin": "https://www.linkedin.com/in/parth-panchal-240024231"
+  },
+  {
+    "name": "Ayush Nanda",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Unknown",
+    "role": "Project Intern, Xavoc Technocrats Pvt. Ltd.",
+    "linkedin": "https://www.linkedin.com/in/aayush-nanda-a1082424a"
+  },
+  {
+    "name": "Kenil Ramani",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Unknown",
+    "role": "Unknown",
+    "linkedin": "https://www.linkedin.com/in/kenilramani-3060hhm"
+  },
+  {
+    "name": "Meet Suthar",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Sahana System Limited",
+    "role": "AI Technology - Delivery & Support Engineer @ Sahana System Limited",
+    "linkedin": "https://www.linkedin.com/in/meet-suthar-70838b215"
+  },
+  {
+    "name": "Viraj Modi",
+    "city": "Gandhinagar",
+    "country": "India",
+    "lat": 23.2156,
+    "lng": 72.6369,
+    "company": "Dhirubhai Ambani Institute of Information and Communication Technology!",
+    "role": "Master of Science - Data Science at Dhirubhai Ambani Institute of Information and Communication Technology!",
+    "linkedin": "https://www.linkedin.com/in/virajmodi08"
+  },
+  {
+    "name": "Aum Pandya",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Unknown",
+    "role": "Project Intern, Xavoc Technocrats Pvt. Ltd",
+    "linkedin": "https://www.linkedin.com/in/aumpandya"
+  },
+  {
+    "name": "Rajeev Joshi",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Electromech Cloudtech Pvt. Ltd.",
+    "role": "Cloud Engineer TraineeCloud Engineer Trainee at Electromech Cloudtech Pvt. Ltd.",
+    "linkedin": "https://www.linkedin.com/in/rajeev-joshi-7964b4221"
+  },
+  {
+    "name": "Pal Shah",
+    "city": "",
+    "country": "Unknown",
+    "lat": 0.0,
+    "lng": 0.0,
+    "company": "Securis360 Inc",
+    "role": "Cyber Security AnalystCyber Security Analyst at Securis360 Inc",
+    "linkedin": "https://www.linkedin.com/in/pal-shah-94a32b273"
+  },
+  {
+    "name": "Chitt Bhavsar",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Nirma University",
+    "role": "Teaching Assistant at Nirma University",
+    "linkedin": "https://www.linkedin.com/in/chitt-bhavsar"
+  },
+  {
+    "name": "Nimit Desai",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Shaligram Infotech",
+    "role": "Junior Software Developer at Shaligram Infotech",
+    "linkedin": "https://www.linkedin.com/in/desai-nimit-a83297189"
+  },
+  {
+    "name": "Dev Shinde",
+    "city": "Benguluru",
+    "country": "India",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "company": "IIITB",
+    "role": "Research Scholar at IIITB",
+    "linkedin": "https://www.linkedin.com/in/dev-shinde-3b422519b"
+  },
+  {
+    "name": "Mohd Mustufa Sama",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Infosys Springboard",
+    "role": "Artificial Intelligence Intern at Infosys Springboard",
+    "linkedin": "https://www.linkedin.com/in/mohd-mustufa-sama-9a5453215"
+  },
+  {
+    "name": "Gunja Shah",
+    "city": "",
+    "country": "Unknown",
+    "lat": 37.0902,
+    "lng": -95.7129,
+    "company": "Unknown",
+    "role": "Unknown",
+    "linkedin": "https://www.linkedin.com/in/gunjashah"
+  },
+  {
+    "name": "Mithil Mohite",
+    "city": "Gujarat",
+    "country": "Unknown",
+    "lat": 22.2587,
+    "lng": 71.1924,
+    "company": "Unknown",
+    "role": "Unknown",
+    "linkedin": "https://www.linkedin.com/in/mithilmohite"
+  },
+  {
+    "name": "Janvi Bhagchandani",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Electromech Cloudtech Pvt. Ltd.",
+    "role": "Cloud Engineer Trainee at Electromech Cloudtech Pvt. Ltd.",
+    "linkedin": "https://www.linkedin.com/in/janvi-bhagchandani-b58853256"
+  },
+  {
+    "name": "Dhvani Parmar",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Sahay Consultancy Group",
+    "role": "Business Analyst Intern at Sahay Consultancy Group",
+    "linkedin": "https://www.linkedin.com/in/dhvani-parmar-136a4b262"
+  },
+  {
+    "name": "Amman Chopadiya",
+    "city": "England",
+    "country": "United Kingdom",
+    "lat": 52.3555,
+    "lng": -1.1743,
+    "company": "Electromech Cloudtech Pvt. Ltd.",
+    "role": "Cloud Engineer Trainee at Electromech Cloudtech Pvt. Ltd.",
+    "linkedin": "https://www.linkedin.com/in/mohammedamman-chopadiya"
+  },
+  {
+    "name": "Khushi More",
+    "city": "",
+    "country": "Unknown",
+    "lat": 0.0,
+    "lng": 0.0,
+    "company": "Unknown",
+    "role": "Unknown",
+    "linkedin": "https://www.linkedin.com/in/khushi-more-37134b270"
+  },
+  {
+    "name": "Deep Nakrani",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Unknown",
+    "role": "Unknown",
+    "linkedin": "https://www.linkedin.com/in/deep-nakrani-5a803a251"
+  },
+  {
+    "name": "Snigdha Joshi",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Unknown",
+    "role": "Unknown",
+    "linkedin": "https://www.linkedin.com/in/snigdha-joshi-20a476253"
+  },
+  {
+    "name": "Prashant Kumbhare",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Unknown",
+    "role": "Unknown",
+    "linkedin": "https://www.linkedin.com/in/prashant-kumbhare-250589271"
+  },
+  {
+    "name": "Vimarsh Tiwari",
+    "city": "",
+    "country": "Unknown",
+    "lat": 0.0,
+    "lng": 0.0,
+    "company": "glint",
+    "role": "Freelance UI/UX Designer at glint",
+    "linkedin": "https://www.linkedin.com/in/vimarsh2013"
+  },
+  {
+    "name": "paxal Shah",
+    "city": "Greater Toronto Area",
+    "country": "Canada",
+    "lat": 43.9019833,
+    "lng": -79.268313,
+    "company": "Unknown",
+    "role": "Unknown",
+    "linkedin": "https://www.linkedin.com/in/pakshal-shah-83974b130"
+  },
+  {
+    "name": "Aarchee gandhi",
+    "city": "Benguluru",
+    "country": "India",
+    "lat": 12.9767936,
+    "lng": 77.590082,
+    "company": "Unknown",
+    "role": "Unknown",
+    "linkedin": "https://www.linkedin.com/in/aarchigandhi"
+  },
+  {
+    "name": "pruthva trivedi",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Unknown",
+    "role": "Unknown",
+    "linkedin": "https://www.linkedin.com/in/pruthva-trivedi-34228b159"
+  },
+  {
+    "name": "nishit prajapati",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Unknown",
+    "role": "Unknown",
+    "linkedin": "https://www.linkedin.com/in/nishith-prajapati-55387215b"
+  },
+  {
+    "name": "sagr soni",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "Unknown",
+    "role": "Unknown",
+    "linkedin": "https://www.linkedin.com/in/sagar-soni-b52399185"
+  },
+  {
+    "name": "shabnam sandhi",
+    "city": "Kuwait",
+    "country": "Kuwait",
+    "lat": 29.2733964,
+    "lng": 47.4979476,
+    "company": "Unknown",
+    "role": "Unknown",
+    "linkedin": "https://www.linkedin.com/in/shabnam-sandhi"
+  },
+  {
+    "name": "Smit Patel",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "",
+    "role": "React Native Developer, DevsTree IT Services Pvt. Ltd.",
+    "linkedin": "https://www.linkedin.com/in/smit-patel-234109215"
+  },
+  {
+    "name": "Shubham Rajpurohit",
+    "city": "Benguluru",
+    "country": "India",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "company": "Synaptic",
+    "role": "Senior Analyst",
+    "linkedin": "https://www.linkedin.com/in/shubham-rajpurohit"
+  },
+  {
+    "name": "Nihal Shah",
+    "city": "Los Angeles",
+    "country": "United States",
+    "lat": 34.0522,
+    "lng": -118.2437,
+    "company": "Azilen Technologies",
+    "role": "Associate Software engineer",
+    "linkedin": "https://www.linkedin.com/in/nihal-shahh"
+  },
+  {
+    "name": "Aniket Khatri",
+    "city": "England",
+    "country": "United Kingdom",
+    "lat": 52.3555,
+    "lng": -1.1743,
+    "company": "Newcastle University",
+    "role": "Innovation and Enterprise Intern(i-lab)",
+    "linkedin": "https://www.linkedin.com/in/aniket-kiri-b2860a177"
+  },
+  {
+    "name": "Vimarsh Tiwari",
+    "city": "Ahmedabad",
+    "country": "India",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "company": "",
+    "role": "Product Designer, All Event",
+    "linkedin": "https://www.linkedin.com/in/vimarsh-tiwari"
+  },
+  {
+    "name": "Smit Patel",
+    "city": "",
+    "country": "Unknown",
+    "lat": 0.0,
+    "lng": 0.0,
+    "company": "",
+    "role": "",
+    "linkedin": ""
+  },
+  {
+    "name": "Shubham Rajpurohit",
+    "city": "",
+    "country": "Unknown",
+    "lat": 0.0,
+    "lng": 0.0,
+    "company": "",
+    "role": "",
+    "linkedin": ""
+  },
+  {
+    "name": "Aniket Khatri",
+    "city": "",
+    "country": "Unknown",
+    "lat": 0.0,
+    "lng": 0.0,
+    "company": "",
+    "role": "",
+    "linkedin": ""
+  }
+]
