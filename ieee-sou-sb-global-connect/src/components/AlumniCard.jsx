@@ -22,7 +22,7 @@ export default function AlumniCard({ data, onClose }) {
         animate={{ x: 0, opacity: 1 }}
         exit={{ x: '100%', opacity: 0 }}
         transition={{ type: 'spring', damping: 25, stiffness: 200 }}
-        className="fixed bottom-0 right-0 top-0 z-50 flex h-full w-full flex-col border-l border-white/10 bg-ieee-darkBg/80 shadow-2xl backdrop-blur-xl md:w-[420px]"
+        className="fixed bottom-0 right-0 top-0 z-50 flex h-full w-full flex-col border-l border-white/10 bg-ieee-darkBg/80 shadow-2xl backdrop-blur-xl md:w-[420px] pointer-events-auto"
       >
         {/* Header / Close */}
         <div className="flex items-center justify-between border-b border-white/5 p-6">
@@ -93,19 +93,21 @@ export default function AlumniCard({ data, onClose }) {
         </div>
 
         {/* Footer Actions */}
-        <div className="border-t border-white/5 p-6">
-          <a
-            href={data.linkedin}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex w-full items-center justify-center gap-2 rounded-2xl bg-ieee-blue py-4 text-sm font-bold text-white shadow-lg transition-all hover:bg-[#00528b] hover:shadow-ieee-blue/20 active:scale-[0.98]"
-          >
-            <span>View LinkedIn Profile</span>
-            <svg className="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-            </svg>
-          </a>
-        </div>
+        {data.linkedin && (
+          <div className="border-t border-white/5 p-6">
+            <a
+              href={data.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex w-full items-center justify-center gap-2 rounded-2xl bg-ieee-blue py-4 text-sm font-bold text-white shadow-lg transition-all hover:bg-[#00528b] hover:shadow-ieee-blue/20 active:scale-[0.98]"
+            >
+              <span>View LinkedIn Profile</span>
+              <svg className="h-4 w-4" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+              </svg>
+            </a>
+          </div>
+        )}
       </MotionDiv>
     </AnimatePresence>
   )

@@ -56,3 +56,21 @@
 ::-webkit-scrollbar-thumb:hover {
   background: rgba(255, 255, 255, 0.2);
 }
+
+/* MapLibre Popup Overrides */
+.rich-popup .maplibregl-popup-content {
+  padding: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+.rich-popup .maplibregl-popup-tip {
+  border-top-color: rgba(10, 25, 47, 0.95) !important;
+  border-bottom-color: rgba(10, 25, 47, 0.95) !important;
+}
+
+/* Ensure the popup container itself doesn't add padding */
+.maplibregl-popup {
+  z-index: 100 !important;
+}

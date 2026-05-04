@@ -1,842 +1,1434 @@
 [
   {
+    "id": "1",
     "name": "Milap Bhanderi",
+    "company": "IBM Canada",
+    "role": "People manager at IBM Canada",
+    "country": "Canada",
     "city": "Nova Scotia",
-    "country": "Canada",
-    "lat": 61.0666922,
-    "lng": -107.991707,
-    "company": "IBM",
-    "role": "people manager at IBM Canada",
-    "linkedin": "https://www.linkedin.com/in/milap-bhanderi"
+    "lat": 44.682,
+    "lng": -63.7443,
+    "linkedin": "https://www.linkedin.com/in/milap-bhanderi",
+    "skills": [
+      "Figma",
+      "Machine Learning",
+      "React"
+    ],
+    "branch": "",
+    "graduationYear": 2023,
+    "mentorAvailable": false,
+    "profilePhoto": ""
   },
   {
+    "id": "2",
     "name": "Hardik Galchar",
-    "city": "Pune",
-    "country": "India",
-    "lat": 22.3511148,
-    "lng": 78.6677428,
-    "company": "PwC",
+    "company": "PwC India",
     "role": "Associate Consultant at  PwC India",
-    "linkedin": "https://www.linkedin.com/in/hardik-galchar-5a463316b"
-  },
-  {
-    "name": "Mahipalsinh Dabhi",
-    "city": "Ontario",
-    "country": "Canada",
-    "lat": 51.2538,
-    "lng": -85.3232,
-    "company": "Unknown",
-    "role": "Unknown",
-    "linkedin": "https://www.linkedin.com/in/mahipal98"
-  },
-  {
-    "name": "Smit Patel",
-    "city": "",
-    "country": "Unknown",
-    "lat": 0.0,
-    "lng": 0.0,
-    "company": "Unknown",
-    "role": "Unknown",
-    "linkedin": "unknown"
-  },
-  {
-    "name": "Harsh Thakkar",
-    "city": "Ahmedabad",
     "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "MarkInfinity",
-    "role": "Founder at MarkInfinity",
-    "linkedin": "https://www.linkedin.com/in/harsh-thakkar-76022414b"
-  },
-  {
-    "name": "Samyak Vora",
-    "city": "",
-    "country": "Unknown",
-    "lat": 40.7128,
-    "lng": -74.006,
-    "company": "NYU langone Health",
-    "role": "IT Project Coordinator at NYU langone Health",
-    "linkedin": "https://www.linkedin.com/in/samyakvora"
-  },
-  {
-    "name": "Kartik Derasari",
-    "city": "",
-    "country": "Unknown",
-    "lat": 40.7128,
-    "lng": -74.006,
-    "company": "Persistent Systems",
-    "role": "Solutions Engineering Lead - Google Cloud & Applied AISolutions Engineering Lead - Google Cloud & Applied AI at Persistent Systems",
-    "linkedin": "https://www.linkedin.com/in/kartikderasari"
-  },
-  {
-    "name": "Ferin Patel",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "HDFC Bank",
-    "role": "Assistant Manager at HDFC Bank",
-    "linkedin": "https://www.linkedin.com/in/pferin"
-  },
-  {
-    "name": "Maitri Patel",
-    "city": "",
-    "country": "Unknown",
-    "lat": 56.1304,
-    "lng": -106.3468,
-    "company": "Lakehead university",
-    "role": "Student At Lakehead university",
-    "linkedin": "https://www.linkedin.com/in/maitri-patel-41944a191"
-  },
-  {
-    "name": "Sonket sarkar",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Tata Consultancy Services",
-    "role": "System Engineer at Tata Consultancy Services",
-    "linkedin": "https://www.linkedin.com/in/sonket-sarkar-b5568815a"
-  },
-  {
-    "name": "priyanshi patel",
-    "city": "",
-    "country": "Unknown",
-    "lat": 56.1304,
-    "lng": -106.3468,
-    "company": "Space-O Technologies",
-    "role": "Quality Analyst at Space-O Technologies",
-    "linkedin": "https://www.linkedin.com/in/priyanshi-patel-556a0419a"
-  },
-  {
-    "name": "umangi shah",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Unknown",
-    "role": "Graphic Designer Vogue commerical venture",
-    "linkedin": "https://www.linkedin.com/in/umangishah14"
-  },
-  {
-    "name": "nirali gandhi",
     "city": "Pune",
-    "country": "India",
     "lat": 18.5204,
     "lng": 73.8567,
+    "linkedin": "https://www.linkedin.com/in/hardik-galchar-5a463316b",
+    "skills": [
+      "C++",
+      "Java",
+      "Machine Learning"
+    ],
+    "branch": "",
+    "graduationYear": 2024,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "3",
+    "name": "Mahipalsinh Dabhi",
+    "company": "Walmart Canada",
+    "role": "Food Lead Department Manager at Walmart Canada",
+    "country": "Canada",
+    "city": "Ontario",
+    "lat": 51.2538,
+    "lng": -85.3232,
+    "linkedin": "https://www.linkedin.com/in/mahipal98",
+    "skills": [
+      "Data Science",
+      "Node.js"
+    ],
+    "branch": "",
+    "graduationYear": 2020,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "4",
+    "name": "Smit Patel",
+    "company": "React Native Developer, DevsTree IT Services Pvt. Ltd.",
+    "role": "React Native Developer, DevsTree IT Services Pvt. Ltd.",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/smit-patel-234109215/",
+    "skills": [
+      "Python",
+      "React",
+      "Java"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "5",
+    "name": "Harsh Thakkar",
+    "company": "MarkInfinity",
+    "role": "Founder at MarkInfinity",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/harsh-thakkar-76022414b",
+    "skills": [
+      "React",
+      "C++",
+      "Node.js"
+    ],
+    "branch": "",
+    "graduationYear": 2020,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "6",
+    "name": "Samyak Vora",
+    "company": "NYU langone Health",
+    "role": "IT Project Coordinator at NYU langone Health",
+    "country": "NewYork",
+    "city": "NewYork",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "linkedin": "https://www.linkedin.com/in/samyakvora",
+    "skills": [
+      "React",
+      "Data Science"
+    ],
+    "branch": "",
+    "graduationYear": 2024,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "7",
+    "name": "Kartik Derasari",
+    "company": "Persistent Systems",
+    "role": "Solutions Engineering Lead - Google Cloud & Applied AISolutions Engineering Lead - Google Cloud & Applied AI at Persistent Systems",
+    "country": "NewYork",
+    "city": "NewYork",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "linkedin": "https://www.linkedin.com/in/kartikderasari",
+    "skills": [
+      "Figma",
+      "React"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "8",
+    "name": "Ferin Patel",
+    "company": "HDFC Bank",
+    "role": "Assistant Manager at HDFC Bank",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/pferin",
+    "skills": [
+      "Go",
+      "React"
+    ],
+    "branch": "",
+    "graduationYear": 2024,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "9",
+    "name": "Maitri Patel",
+    "company": "Student At Lakehead university",
+    "role": "Student At Lakehead university",
+    "country": "Canada",
+    "city": "Canada",
+    "lat": 56.1304,
+    "lng": -106.3468,
+    "linkedin": "https://www.linkedin.com/in/maitri-patel-41944a191",
+    "skills": [
+      "Node.js",
+      "React",
+      "Data Science"
+    ],
+    "branch": "",
+    "graduationYear": 2020,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "10",
+    "name": "Sonket sarkar",
+    "company": "Tata Consultancy Services",
+    "role": "System Engineer at Tata Consultancy Services",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/sonket-sarkar-b5568815a",
+    "skills": [
+      "Go",
+      "React",
+      "C++"
+    ],
+    "branch": "",
+    "graduationYear": 2023,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "11",
+    "name": "priyanshi patel",
+    "company": "Space-O Technologies",
+    "role": "Quality Analyst at Space-O Technologies",
+    "country": "Canada",
+    "city": "Canada",
+    "lat": 56.1304,
+    "lng": -106.3468,
+    "linkedin": "https://www.linkedin.com/in/priyanshi-patel-556a0419a",
+    "skills": [
+      "Node.js",
+      "Java"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "12",
+    "name": "umangi shah",
+    "company": "Graphic Designer Vogue commerical venture",
+    "role": "Graphic Designer Vogue commerical venture",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/umangishah14",
+    "skills": [
+      "AWS"
+    ],
+    "branch": "",
+    "graduationYear": 2021,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "13",
+    "name": "nirali gandhi",
     "company": "OpenXcell Technolabs",
     "role": "Associate Software Developer at OpenXcell Technolabs",
-    "linkedin": "https://www.linkedin.com/in/niraligandhi"
+    "country": "India",
+    "city": "Pune",
+    "lat": 18.5204,
+    "lng": 73.8567,
+    "linkedin": "https://www.linkedin.com/in/niraligandhi",
+    "skills": [
+      "Java",
+      "Data Science",
+      "Machine Learning"
+    ],
+    "branch": "",
+    "graduationYear": 2021,
+    "mentorAvailable": false,
+    "profilePhoto": ""
   },
   {
+    "id": "14",
     "name": "Raina Raval",
-    "city": "",
-    "country": "Unknown",
+    "company": "Capgemini",
+    "role": "Senior User Experience Analyst at Capgemini ",
+    "country": "Benguluru",
+    "city": "Benguluru",
     "lat": 12.9716,
     "lng": 77.5946,
-    "company": "Unknown",
-    "role": "Unknown",
-    "linkedin": "https://www.linkedin.com/in/raina-raval-747ab8206"
+    "linkedin": "https://www.linkedin.com/in/raina-raval-747ab8206",
+    "skills": [
+      "React",
+      "Node.js",
+      "Go"
+    ],
+    "branch": "",
+    "graduationYear": 2021,
+    "mentorAvailable": false,
+    "profilePhoto": ""
   },
   {
+    "id": "15",
     "name": "Parth Patel",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
     "company": "Enfochips",
     "role": "Software Engineer at Enfochips",
-    "linkedin": "https://www.linkedin.com/in/parth-patel-09364b198"
-  },
-  {
-    "name": "Akshat Suthar",
-    "city": "Ahmedabad",
     "country": "India",
+    "city": "Ahmedabad",
     "lat": 23.0225,
     "lng": 72.571389,
-    "company": "Unknown",
-    "role": "\"",
-    "linkedin": "https://www.linkedin.com/in/akshat-suthar-510ba816a"
+    "linkedin": "https://www.linkedin.com/in/parth-patel-09364b198",
+    "skills": [
+      "Data Science",
+      "React",
+      "Figma"
+    ],
+    "branch": "",
+    "graduationYear": 2021,
+    "mentorAvailable": false,
+    "profilePhoto": ""
   },
   {
-    "name": "Miral Songhela",
-    "city": "Noida",
+    "id": "16",
+    "name": "Akshat Suthar",
+    "company": "Crest Data",
+    "role": "Senior SOC Analyst at Crest Data",
     "country": "India",
-    "lat": 28.5355,
-    "lng": 77.391,
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/akshat-suthar-510ba816a",
+    "skills": [
+      "Python"
+    ],
+    "branch": "",
+    "graduationYear": 2020,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "17",
+    "name": "Miral Songhela",
     "company": "Adda247",
     "role": "Associate Director at Adda247",
-    "linkedin": "https://www.linkedin.com/in/miral-songhela"
+    "country": "India",
+    "city": "Noida",
+    "lat": 28.5355,
+    "lng": 77.391,
+    "linkedin": "https://www.linkedin.com/in/miral-songhela",
+    "skills": [
+      "C++",
+      "Figma",
+      "Java"
+    ],
+    "branch": "",
+    "graduationYear": 2020,
+    "mentorAvailable": false,
+    "profilePhoto": ""
   },
   {
+    "id": "18",
     "name": "Dinkal Panchal",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 22.3511148,
-    "lng": 78.6677428,
     "company": "NexusLink Services India Pvt Ltd",
     "role": "Business Analyst Scrum MasterBusiness Analyst Scrum Master at NexusLink Services India Pvt Ltd",
-    "linkedin": "https://www.linkedin.com/in/dinkalpanchal48"
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/dinkalpanchal48",
+    "skills": [
+      "AWS"
+    ],
+    "branch": "",
+    "graduationYear": 2024,
+    "mentorAvailable": false,
+    "profilePhoto": ""
   },
   {
+    "id": "19",
     "name": "Khushi Sachade",
-    "city": "",
-    "country": "Unknown",
-    "lat": 37.0902,
-    "lng": -95.7129,
     "company": "Arizona State University",
     "role": "Graduate Teaching Assistant at Arizona State University",
-    "linkedin": "https://www.linkedin.com/in/khushi-sachade"
+    "country": "United States",
+    "city": "United States",
+    "lat": 37.0902,
+    "lng": -95.7129,
+    "linkedin": "https://www.linkedin.com/in/khushi-sachade",
+    "skills": [
+      "React"
+    ],
+    "branch": "",
+    "graduationYear": 2020,
+    "mentorAvailable": false,
+    "profilePhoto": ""
   },
   {
+    "id": "20",
     "name": "Kunjan Bhavsar",
-    "city": "",
-    "country": "Unknown",
-    "lat": 56.1304,
-    "lng": -106.3468,
     "company": "Pita Factory",
     "role": "Food Attendant at Pita Factory",
-    "linkedin": "https://www.linkedin.com/in/bkunjan"
+    "country": "Canada",
+    "city": "Canada",
+    "lat": 56.1304,
+    "lng": -106.3468,
+    "linkedin": "https://www.linkedin.com/in/bkunjan",
+    "skills": [
+      "Machine Learning"
+    ],
+    "branch": "",
+    "graduationYear": 2021,
+    "mentorAvailable": false,
+    "profilePhoto": ""
   },
   {
+    "id": "21",
     "name": "Aniket Ahir",
-    "city": "",
-    "country": "Unknown",
-    "lat": 37.0902,
-    "lng": -95.7129,
     "company": "Arizona State University",
     "role": "Research Assistant - Living Repository at Arizona State University",
-    "linkedin": "https://www.linkedin.com/in/aniketahir"
+    "country": "United States",
+    "city": "United States",
+    "lat": 37.0902,
+    "lng": -95.7129,
+    "linkedin": "https://www.linkedin.com/in/aniketahir",
+    "skills": [
+      "AWS"
+    ],
+    "branch": "",
+    "graduationYear": 2022,
+    "mentorAvailable": false,
+    "profilePhoto": ""
   },
   {
+    "id": "22",
     "name": "HEMLATA ADTANI",
-    "city": "Ahmedabad",
+    "company": "Software Engineer - Tridhya Tech Limited",
+    "role": "Software Engineer - Tridhya Tech Limited",
     "country": "India",
+    "city": "Ahmedabad",
     "lat": 23.0225,
     "lng": 72.571389,
-    "company": "Unknown",
-    "role": "Software Engineer - Tridhya Tech Limited",
-    "linkedin": "https://www.linkedin.com/in/hemlata-adtani-41860315a"
+    "linkedin": "https://www.linkedin.com/in/hemlata-adtani-41860315a",
+    "skills": [
+      "Figma",
+      "Go",
+      "Java"
+    ],
+    "branch": "",
+    "graduationYear": 2021,
+    "mentorAvailable": false,
+    "profilePhoto": ""
   },
   {
+    "id": "23",
     "name": "Darsh Patel",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
     "company": "Argusof",
     "role": "Programmer Analyst at Argusof",
-    "linkedin": "https://www.linkedin.com/in/darshpatel981"
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/darshpatel981",
+    "skills": [
+      "React",
+      "Node.js",
+      "Python"
+    ],
+    "branch": "",
+    "graduationYear": 2024,
+    "mentorAvailable": false,
+    "profilePhoto": ""
   },
   {
+    "id": "24",
+    "name": "Shubham Rajpurohit",
+    "company": "Synaptic",
+    "role": "Senior Analyst at Synaptic",
+    "country": "India",
+    "city": "Benguluru",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "linkedin": "https://www.linkedin.com/in/shubham-rajpurohit/",
+    "skills": [
+      "C++"
+    ],
+    "branch": "",
+    "graduationYear": 2020,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "25",
     "name": "Akshat Ramani",
-    "city": "",
-    "country": "Unknown",
+    "company": "Owner of Diamond Company",
+    "role": "Owner of Diamond Company ",
+    "country": "Canada",
+    "city": "Canada",
     "lat": 56.1304,
     "lng": -106.3468,
-    "company": "Unknown",
-    "role": "Unknown",
-    "linkedin": "https://www.linkedin.com/in/akshatramani"
+    "linkedin": "https://www.linkedin.com/in/akshatramani",
+    "skills": [
+      "Data Science",
+      "Figma",
+      "C++"
+    ],
+    "branch": "",
+    "graduationYear": 2024,
+    "mentorAvailable": false,
+    "profilePhoto": ""
   },
   {
+    "id": "26",
     "name": "Nihal Shah",
-    "city": "",
-    "country": "Unknown",
-    "lat": 0.0,
-    "lng": 0.0,
     "company": "Azilen Technologies",
     "role": "Associate Software engineer at Azilen Technologies",
-    "linkedin": "https://www.linkedin.com/search/results/all"
-  },
-  {
-    "name": "Maharsh Patel",
-    "city": "Gurugram",
-    "country": "India",
-    "lat": 28.4595,
-    "lng": 77.0266,
-    "company": "Adda247",
-    "role": "SDE-1 at Adda247",
-    "linkedin": "https://www.linkedin.com/in/themaharshpatel"
-  },
-  {
-    "name": "Prit Thakkar",
-    "city": "",
-    "country": "Unknown",
-    "lat": 37.0902,
-    "lng": -95.7129,
-    "company": "Software Architech Inc.",
-    "role": "Software Developer Software Developer at Software Architech Inc.",
-    "linkedin": "https://www.linkedin.com/in/thakkarpritt"
-  },
-  {
-    "name": "BHAVIK CHOPRA",
-    "city": "NewYork",
-    "country": "United States",
-    "lat": 40.7128,
-    "lng": -74.006,
-    "company": "Metropolitan Transportation Authority",
-    "role": "Data Analyst at Metropolitan Transportation Authority",
-    "linkedin": "https://www.linkedin.com/in/jbhavik70"
-  },
-  {
-    "name": "Vrushti Shah",
-    "city": "Ahmdebad",
-    "country": "Unknown",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Cygnet.One",
-    "role": "Associate Business Analyst at Cygnet.One",
-    "linkedin": "https://www.linkedin.com/in/vrushti-shah-4681951ab"
-  },
-  {
-    "name": "Vraj patel",
-    "city": "",
-    "country": "Unknown",
-    "lat": 56.1304,
-    "lng": -106.3468,
-    "company": "Intuit",
-    "role": "Full Stack Developer at Intuit",
-    "linkedin": "https://www.linkedin.com/in/vrajpatel1411"
-  },
-  {
-    "name": "Abhay Pisharodi",
-    "city": "Gandhinagar",
-    "country": "India",
-    "lat": 23.2156,
-    "lng": 72.6369,
-    "company": "Unknown",
-    "role": "Artificial Intelligence Intern Sahana System Limited",
-    "linkedin": "https://www.linkedin.com/in/abhay-pisharodi-26a985214"
-  },
-  {
-    "name": "MIDHUN NAIR",
-    "city": "New Delhi",
-    "country": "India",
-    "lat": 28.6139,
-    "lng": 77.209,
-    "company": "Krish technoliges",
-    "role": "Software Developer at Krish technoliges",
-    "linkedin": "https://www.linkedin.com/in/itsmidhunnair"
-  },
-  {
-    "name": "Bhanudatsinh Jhala",
-    "city": "Noida",
-    "country": "India",
-    "lat": 28.5355,
-    "lng": 77.391,
-    "company": "Viitor Cloud Technologies",
-    "role": "Software Engineer at Viitor Cloud Technologies",
-    "linkedin": "https://www.linkedin.com/in/bhanudatsinh"
-  },
-  {
-    "name": "Akhil Paloli",
-    "city": "Noida",
-    "country": "India",
-    "lat": 28.5355,
-    "lng": 77.391,
-    "company": "Hitech Digital Solutions",
-    "role": "Prompt EngineerPrompt Engineer at Hitech Digital Solutions",
-    "linkedin": "https://www.linkedin.com/in/paloliakhilr"
-  },
-  {
-    "name": "Hotri Trivedi",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 22.3511148,
-    "lng": 78.6677428,
-    "company": "Entrepreneurship Development Institute of",
-    "role": "Student at Entrepreneurship Development Institute of India",
-    "linkedin": "https://www.linkedin.com/in/hotri-trivedi-719169215"
-  },
-  {
-    "name": "Yukta Suthar",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Simform",
-    "role": "DevOps Engineer at Simform",
-    "linkedin": "https://www.linkedin.com/in/yuktasuthar"
-  },
-  {
-    "name": "DARSHIL GABANI",
-    "city": "",
-    "country": "Unknown",
-    "lat": 56.1304,
-    "lng": -106.3468,
-    "company": "BiztechCS",
-    "role": "Software Engineer Mobile Intern at BiztechCS",
-    "linkedin": "https://www.linkedin.com/in/darshilgabani"
-  },
-  {
-    "name": "Divya Shah",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Enignova",
-    "role": "Unity Developer & XR Consultant at Enignova",
-    "linkedin": "https://www.linkedin.com/in/divya-shah-2287021aa"
-  },
-  {
-    "name": "Divyesh Patel",
-    "city": "",
-    "country": "Unknown",
-    "lat": 37.0902,
-    "lng": -95.7129,
-    "company": "Unknown",
-    "role": "Artificial Intelligence Intern Sahana System Limited",
-    "linkedin": "https://www.linkedin.com/in/thedivyeshpatel"
-  },
-  {
-    "name": "Jeel Vekariya",
-    "city": "Surat",
-    "country": "India",
-    "lat": 21.1702,
-    "lng": 72.8311,
-    "company": "Red And White Multimedia Education",
-    "role": "Cyber Security Instructor at Red And White Multimedia Education",
-    "linkedin": "https://www.linkedin.com/in/jeel-vekariya-9a4204212"
-  },
-  {
-    "name": "Amaan Hamid",
-    "city": "",
-    "country": "Unknown",
-    "lat": -25.2744,
-    "lng": 133.7751,
-    "company": "University of Adelaide",
-    "role": "Student at University of Adelaide",
-    "linkedin": "https://www.linkedin.com/in/amaan-hamid-970973214"
-  },
-  {
-    "name": "ABHI KEVADIYA",
-    "city": "",
-    "country": "Unknown",
-    "lat": 56.1304,
-    "lng": -106.3468,
-    "company": "Indiana University Residential Programs and Services",
-    "role": "Resident Assistant at Indiana University Residential Programs and Services",
-    "linkedin": "https://www.linkedin.com/in/abhikevadiya"
-  },
-  {
-    "name": "Abhay Pisharodi",
-    "city": "",
-    "country": "Unknown",
-    "lat": 0.0,
-    "lng": 0.0,
-    "company": "IIT Gandhinagar",
-    "role": "Artificial Intelligence Intern Sahana System Limited, student at IIT Gandhinagar",
-    "linkedin": "https://www.linkedin.com/in/abhayvg"
-  },
-  {
-    "name": "Siddh Bhavsar",
-    "city": "Valsad",
-    "country": "India",
-    "lat": 20.5992,
-    "lng": 72.9342,
-    "company": "1Rivet",
-    "role": "BA intern at 1Rivet",
-    "linkedin": "https://www.linkedin.com/in/siddh-bhavsar-3847061b4"
-  },
-  {
-    "name": "Jeel Vekariya",
-    "city": "Surat",
-    "country": "India",
-    "lat": 21.1702,
-    "lng": 72.8311,
-    "company": "Red And White Multimedia Education",
-    "role": "Cyber Security Instructor at Red And White Multimedia Education",
-    "linkedin": "https://www.linkedin.com/in/jeel-vekariya"
-  },
-  {
-    "name": "Patel Om Sandipbhai",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Xavoc Technocrats Pvt. Ltd.",
-    "role": "Project Intern at Xavoc Technocrats Pvt. Ltd.",
-    "linkedin": "https://www.linkedin.com/in/om-patel-311083232"
-  },
-  {
-    "name": "Rushi Prajapati",
-    "city": "",
-    "country": "Unknown",
-    "lat": 40.7128,
-    "lng": -74.006,
-    "company": "Sahana System Limited",
-    "role": "Al Technology - Delivery & Support Engineer at Sahana System Limited",
-    "linkedin": "https://www.linkedin.com/in/rushi-prajapati12"
-  },
-  {
-    "name": "Gautam Patidar",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Unknown",
-    "role": "InfoSec Compliance Associate Consultant",
-    "linkedin": "https://www.linkedin.com/in/gautam-patidar-86811b215"
-  },
-  {
-    "name": "Parth Panchal",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Unknown",
-    "role": "Unknown",
-    "linkedin": "https://www.linkedin.com/in/parth-panchal-240024231"
-  },
-  {
-    "name": "Ayush Nanda",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Unknown",
-    "role": "Project Intern, Xavoc Technocrats Pvt. Ltd.",
-    "linkedin": "https://www.linkedin.com/in/aayush-nanda-a1082424a"
-  },
-  {
-    "name": "Kenil Ramani",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Unknown",
-    "role": "Unknown",
-    "linkedin": "https://www.linkedin.com/in/kenilramani-3060hhm"
-  },
-  {
-    "name": "Meet Suthar",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Sahana System Limited",
-    "role": "AI Technology - Delivery & Support Engineer @ Sahana System Limited",
-    "linkedin": "https://www.linkedin.com/in/meet-suthar-70838b215"
-  },
-  {
-    "name": "Viraj Modi",
-    "city": "Gandhinagar",
-    "country": "India",
-    "lat": 23.2156,
-    "lng": 72.6369,
-    "company": "Dhirubhai Ambani Institute of Information and Communication Technology!",
-    "role": "Master of Science - Data Science at Dhirubhai Ambani Institute of Information and Communication Technology!",
-    "linkedin": "https://www.linkedin.com/in/virajmodi08"
-  },
-  {
-    "name": "Aum Pandya",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Unknown",
-    "role": "Project Intern, Xavoc Technocrats Pvt. Ltd",
-    "linkedin": "https://www.linkedin.com/in/aumpandya"
-  },
-  {
-    "name": "Rajeev Joshi",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Electromech Cloudtech Pvt. Ltd.",
-    "role": "Cloud Engineer TraineeCloud Engineer Trainee at Electromech Cloudtech Pvt. Ltd.",
-    "linkedin": "https://www.linkedin.com/in/rajeev-joshi-7964b4221"
-  },
-  {
-    "name": "Pal Shah",
-    "city": "",
-    "country": "Unknown",
-    "lat": 0.0,
-    "lng": 0.0,
-    "company": "Securis360 Inc",
-    "role": "Cyber Security AnalystCyber Security Analyst at Securis360 Inc",
-    "linkedin": "https://www.linkedin.com/in/pal-shah-94a32b273"
-  },
-  {
-    "name": "Chitt Bhavsar",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Nirma University",
-    "role": "Teaching Assistant at Nirma University",
-    "linkedin": "https://www.linkedin.com/in/chitt-bhavsar"
-  },
-  {
-    "name": "Nimit Desai",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Shaligram Infotech",
-    "role": "Junior Software Developer at Shaligram Infotech",
-    "linkedin": "https://www.linkedin.com/in/desai-nimit-a83297189"
-  },
-  {
-    "name": "Dev Shinde",
-    "city": "Benguluru",
-    "country": "India",
-    "lat": 12.9716,
-    "lng": 77.5946,
-    "company": "IIITB",
-    "role": "Research Scholar at IIITB",
-    "linkedin": "https://www.linkedin.com/in/dev-shinde-3b422519b"
-  },
-  {
-    "name": "Mohd Mustufa Sama",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Infosys Springboard",
-    "role": "Artificial Intelligence Intern at Infosys Springboard",
-    "linkedin": "https://www.linkedin.com/in/mohd-mustufa-sama-9a5453215"
-  },
-  {
-    "name": "Gunja Shah",
-    "city": "",
-    "country": "Unknown",
-    "lat": 37.0902,
-    "lng": -95.7129,
-    "company": "Unknown",
-    "role": "Unknown",
-    "linkedin": "https://www.linkedin.com/in/gunjashah"
-  },
-  {
-    "name": "Mithil Mohite",
-    "city": "Gujarat",
-    "country": "Unknown",
-    "lat": 22.2587,
-    "lng": 71.1924,
-    "company": "Unknown",
-    "role": "Unknown",
-    "linkedin": "https://www.linkedin.com/in/mithilmohite"
-  },
-  {
-    "name": "Janvi Bhagchandani",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Electromech Cloudtech Pvt. Ltd.",
-    "role": "Cloud Engineer Trainee at Electromech Cloudtech Pvt. Ltd.",
-    "linkedin": "https://www.linkedin.com/in/janvi-bhagchandani-b58853256"
-  },
-  {
-    "name": "Dhvani Parmar",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Sahay Consultancy Group",
-    "role": "Business Analyst Intern at Sahay Consultancy Group",
-    "linkedin": "https://www.linkedin.com/in/dhvani-parmar-136a4b262"
-  },
-  {
-    "name": "Amman Chopadiya",
-    "city": "England",
-    "country": "United Kingdom",
-    "lat": 52.3555,
-    "lng": -1.1743,
-    "company": "Electromech Cloudtech Pvt. Ltd.",
-    "role": "Cloud Engineer Trainee at Electromech Cloudtech Pvt. Ltd.",
-    "linkedin": "https://www.linkedin.com/in/mohammedamman-chopadiya"
-  },
-  {
-    "name": "Khushi More",
-    "city": "",
-    "country": "Unknown",
-    "lat": 0.0,
-    "lng": 0.0,
-    "company": "Unknown",
-    "role": "Unknown",
-    "linkedin": "https://www.linkedin.com/in/khushi-more-37134b270"
-  },
-  {
-    "name": "Deep Nakrani",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Unknown",
-    "role": "Unknown",
-    "linkedin": "https://www.linkedin.com/in/deep-nakrani-5a803a251"
-  },
-  {
-    "name": "Snigdha Joshi",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Unknown",
-    "role": "Unknown",
-    "linkedin": "https://www.linkedin.com/in/snigdha-joshi-20a476253"
-  },
-  {
-    "name": "Prashant Kumbhare",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Unknown",
-    "role": "Unknown",
-    "linkedin": "https://www.linkedin.com/in/prashant-kumbhare-250589271"
-  },
-  {
-    "name": "Vimarsh Tiwari",
-    "city": "",
-    "country": "Unknown",
-    "lat": 0.0,
-    "lng": 0.0,
-    "company": "glint",
-    "role": "Freelance UI/UX Designer at glint",
-    "linkedin": "https://www.linkedin.com/in/vimarsh2013"
-  },
-  {
-    "name": "paxal Shah",
-    "city": "Greater Toronto Area",
-    "country": "Canada",
-    "lat": 43.9019833,
-    "lng": -79.268313,
-    "company": "Unknown",
-    "role": "Unknown",
-    "linkedin": "https://www.linkedin.com/in/pakshal-shah-83974b130"
-  },
-  {
-    "name": "Aarchee gandhi",
-    "city": "Benguluru",
-    "country": "India",
-    "lat": 12.9767936,
-    "lng": 77.590082,
-    "company": "Unknown",
-    "role": "Unknown",
-    "linkedin": "https://www.linkedin.com/in/aarchigandhi"
-  },
-  {
-    "name": "pruthva trivedi",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Unknown",
-    "role": "Unknown",
-    "linkedin": "https://www.linkedin.com/in/pruthva-trivedi-34228b159"
-  },
-  {
-    "name": "nishit prajapati",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Unknown",
-    "role": "Unknown",
-    "linkedin": "https://www.linkedin.com/in/nishith-prajapati-55387215b"
-  },
-  {
-    "name": "sagr soni",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "Unknown",
-    "role": "Unknown",
-    "linkedin": "https://www.linkedin.com/in/sagar-soni-b52399185"
-  },
-  {
-    "name": "shabnam sandhi",
-    "city": "Kuwait",
-    "country": "Kuwait",
-    "lat": 29.2733964,
-    "lng": 47.4979476,
-    "company": "Unknown",
-    "role": "Unknown",
-    "linkedin": "https://www.linkedin.com/in/shabnam-sandhi"
-  },
-  {
-    "name": "Smit Patel",
-    "city": "Ahmedabad",
-    "country": "India",
-    "lat": 23.0225,
-    "lng": 72.571389,
-    "company": "",
-    "role": "React Native Developer, DevsTree IT Services Pvt. Ltd.",
-    "linkedin": "https://www.linkedin.com/in/smit-patel-234109215"
-  },
-  {
-    "name": "Shubham Rajpurohit",
-    "city": "Benguluru",
-    "country": "India",
-    "lat": 12.9716,
-    "lng": 77.5946,
-    "company": "Synaptic",
-    "role": "Senior Analyst",
-    "linkedin": "https://www.linkedin.com/in/shubham-rajpurohit"
-  },
-  {
-    "name": "Nihal Shah",
+    "country": "US",
     "city": "Los Angeles",
-    "country": "United States",
     "lat": 34.0522,
     "lng": -118.2437,
-    "company": "Azilen Technologies",
-    "role": "Associate Software engineer",
-    "linkedin": "https://www.linkedin.com/in/nihal-shahh"
+    "linkedin": "https://www.linkedin.com/in/nihal-shahh/",
+    "skills": [
+      "Java"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
   },
   {
-    "name": "Aniket Khatri",
-    "city": "England",
-    "country": "United Kingdom",
-    "lat": 52.3555,
-    "lng": -1.1743,
-    "company": "Newcastle University",
-    "role": "Innovation and Enterprise Intern(i-lab)",
-    "linkedin": "https://www.linkedin.com/in/aniket-kiri-b2860a177"
-  },
-  {
-    "name": "Vimarsh Tiwari",
-    "city": "Ahmedabad",
+    "id": "27",
+    "name": "Maharsh Patel",
+    "company": "Adda247",
+    "role": "SDE-1 at Adda247",
     "country": "India",
+    "city": "Gurugram",
+    "lat": 28.4595,
+    "lng": 77.0266,
+    "linkedin": "https://www.linkedin.com/in/themaharshpatel",
+    "skills": [
+      "Machine Learning",
+      "AWS",
+      "React"
+    ],
+    "branch": "",
+    "graduationYear": 2020,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "28",
+    "name": "Prit Thakkar",
+    "company": "Software Architech Inc.",
+    "role": "Software Developer Software Developer at Software Architech Inc.",
+    "country": "United States",
+    "city": "United States",
+    "lat": 37.0902,
+    "lng": -95.7129,
+    "linkedin": "https://www.linkedin.com/in/thakkarpritt",
+    "skills": [
+      "C++",
+      "Node.js"
+    ],
+    "branch": "",
+    "graduationYear": 2021,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "29",
+    "name": "BHAVIK CHOPRA",
+    "company": "Metropolitan Transportation Authority",
+    "role": "Data Analyst at Metropolitan Transportation Authority",
+    "country": "US",
+    "city": "NewYork",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "linkedin": "https://www.linkedin.com/in/jbhavik70",
+    "skills": [
+      "React",
+      "Java"
+    ],
+    "branch": "",
+    "graduationYear": 2021,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "30",
+    "name": "Vrushti Shah",
+    "company": "Cygnet.One",
+    "role": "Associate Business Analyst at Cygnet.One",
+    "country": "India",
+    "city": "Ahmdebad",
     "lat": 23.0225,
     "lng": 72.571389,
-    "company": "",
-    "role": "Product Designer, All Event",
-    "linkedin": "https://www.linkedin.com/in/vimarsh-tiwari"
+    "linkedin": "https://www.linkedin.com/in/vrushti-shah-4681951ab",
+    "skills": [
+      "React",
+      "AWS",
+      "Python"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
   },
   {
-    "name": "Smit Patel",
-    "city": "",
-    "country": "Unknown",
-    "lat": 0.0,
-    "lng": 0.0,
-    "company": "",
-    "role": "",
-    "linkedin": ""
+    "id": "31",
+    "name": "Vraj patel",
+    "company": "Intuit",
+    "role": "Full Stack Developer at Intuit",
+    "country": "Canada",
+    "city": "Canada",
+    "lat": 56.1304,
+    "lng": -106.3468,
+    "linkedin": "https://www.linkedin.com/in/vrajpatel1411",
+    "skills": [
+      "Machine Learning",
+      "Figma",
+      "AWS"
+    ],
+    "branch": "",
+    "graduationYear": 2020,
+    "mentorAvailable": false,
+    "profilePhoto": ""
   },
   {
-    "name": "Shubham Rajpurohit",
-    "city": "",
-    "country": "Unknown",
-    "lat": 0.0,
-    "lng": 0.0,
-    "company": "",
-    "role": "",
-    "linkedin": ""
+    "id": "32",
+    "name": "Abhay Pisharodi",
+    "company": "Artificial Intelligence Intern Sahana System Limited",
+    "role": "Artificial Intelligence Intern Sahana System Limited",
+    "country": "India",
+    "city": "Gandhinagar",
+    "lat": 23.2156,
+    "lng": 72.6369,
+    "linkedin": "https://www.linkedin.com/in/abhay-pisharodi-26a985214",
+    "skills": [
+      "Python",
+      "Figma"
+    ],
+    "branch": "",
+    "graduationYear": 2021,
+    "mentorAvailable": false,
+    "profilePhoto": ""
   },
   {
+    "id": "33",
+    "name": "MIDHUN NAIR",
+    "company": "Krish technoliges",
+    "role": "Software Developer at Krish technoliges",
+    "country": "India",
+    "city": "New Delhi",
+    "lat": 28.6139,
+    "lng": 77.209,
+    "linkedin": "https://www.linkedin.com/in/itsmidhunnair",
+    "skills": [
+      "AWS"
+    ],
+    "branch": "",
+    "graduationYear": 2022,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "34",
+    "name": "Bhanudatsinh Jhala",
+    "company": "Viitor Cloud Technologies",
+    "role": "Software Engineer at Viitor Cloud Technologies",
+    "country": "India",
+    "city": "Noida",
+    "lat": 28.5355,
+    "lng": 77.391,
+    "linkedin": "https://www.linkedin.com/in/bhanudatsinh",
+    "skills": [
+      "Java"
+    ],
+    "branch": "",
+    "graduationYear": 2023,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "35",
+    "name": "Akhil Paloli",
+    "company": "Hitech Digital Solutions",
+    "role": "Prompt EngineerPrompt Engineer at Hitech Digital Solutions",
+    "country": "India",
+    "city": "Noida",
+    "lat": 28.5355,
+    "lng": 77.391,
+    "linkedin": "https://www.linkedin.com/in/paloliakhilr",
+    "skills": [
+      "Java"
+    ],
+    "branch": "",
+    "graduationYear": 2023,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "36",
+    "name": "Hotri Trivedi",
+    "company": "Entrepreneurship Development Institute of India",
+    "role": "Student at Entrepreneurship Development Institute of India",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/hotri-trivedi-719169215",
+    "skills": [
+      "Machine Learning",
+      "Figma"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "37",
+    "name": "Yukta Suthar",
+    "company": "Simform",
+    "role": "DevOps Engineer at Simform",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/yuktasuthar",
+    "skills": [
+      "Java",
+      "Go"
+    ],
+    "branch": "",
+    "graduationYear": 2024,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "38",
+    "name": "DARSHIL GABANI",
+    "company": "BiztechCS",
+    "role": "Software Engineer Mobile Intern at BiztechCS",
+    "country": "Los Angeles",
+    "city": "Los Angeles",
+    "lat": 56.1304,
+    "lng": -106.3468,
+    "linkedin": "https://www.linkedin.com/in/darshilgabani",
+    "skills": [
+      "AWS",
+      "Python"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "39",
+    "name": "Divya Shah",
+    "company": "Enignova",
+    "role": "Unity Developer & XR Consultant at Enignova",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/divya-shah-2287021aa",
+    "skills": [
+      "Node.js",
+      "Machine Learning"
+    ],
+    "branch": "",
+    "graduationYear": 2021,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "40",
+    "name": "Divyesh Patel",
+    "company": "Artificial Intelligence Intern Sahana System Limited",
+    "role": "Artificial Intelligence Intern Sahana System Limited",
+    "country": "United States",
+    "city": "United States",
+    "lat": 37.0902,
+    "lng": -95.7129,
+    "linkedin": "https://www.linkedin.com/in/thedivyeshpatel",
+    "skills": [
+      "React",
+      "Java"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "41",
+    "name": "Jeel Vekariya",
+    "company": "Red And White Multimedia Education",
+    "role": "Cyber Security Instructor at Red And White Multimedia Education",
+    "country": "India",
+    "city": "Surat",
+    "lat": 21.1702,
+    "lng": 72.8311,
+    "linkedin": "https://www.linkedin.com/in/jeel-vekariya-9a4204212",
+    "skills": [
+      "Python"
+    ],
+    "branch": "",
+    "graduationYear": 2020,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "42",
+    "name": "Amaan Hamid",
+    "company": "University of Adelaide",
+    "role": "Student at University of Adelaide",
+    "country": "Australia",
+    "city": "Australia",
+    "lat": -25.2744,
+    "lng": 133.7751,
+    "linkedin": "https://www.linkedin.com/in/amaan-hamid-970973214",
+    "skills": [
+      "React",
+      "Python"
+    ],
+    "branch": "",
+    "graduationYear": 2023,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "43",
+    "name": "ABHI KEVADIYA",
+    "company": "Indiana University Residential Programs and Services",
+    "role": "Resident Assistant at Indiana University Residential Programs and Services",
+    "country": "Los Angeles",
+    "city": "Los Angeles",
+    "lat": 56.1304,
+    "lng": -106.3468,
+    "linkedin": "https://www.linkedin.com/in/abhikevadiya",
+    "skills": [
+      "Java",
+      "Node.js"
+    ],
+    "branch": "",
+    "graduationYear": 2022,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "44",
+    "name": "Siddh Bhavsar",
+    "company": "1Rivet",
+    "role": "BA intern at 1Rivet",
+    "country": "India",
+    "city": "Valsad",
+    "lat": 20.5992,
+    "lng": 72.9342,
+    "linkedin": "https://www.linkedin.com/in/siddh-bhavsar-3847061b4",
+    "skills": [
+      "AWS",
+      "Java"
+    ],
+    "branch": "",
+    "graduationYear": 2020,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "45",
     "name": "Aniket Khatri",
-    "city": "",
-    "country": "Unknown",
-    "lat": 0.0,
-    "lng": 0.0,
+    "company": "Newcastle University",
+    "role": "Innovation and Enterprise Intern(i-lab) at Newcastle University",
+    "country": "UK",
+    "city": "England",
+    "lat": 52.3555,
+    "lng": -1.1743,
+    "linkedin": "https://www.linkedin.com/in/aniket-kiri-b2860a177/",
+    "skills": [
+      "Java",
+      "Figma"
+    ],
+    "branch": "",
+    "graduationYear": 2023,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "46",
+    "name": "Jeel Vekariya",
+    "company": "Red And White Multimedia Education",
+    "role": "Cyber Security Instructor at Red And White Multimedia Education",
+    "country": "India",
+    "city": "Surat",
+    "lat": 21.1702,
+    "lng": 72.8311,
+    "linkedin": "https://www.linkedin.com/in/jeel-vekariya",
+    "skills": [
+      "React",
+      "Go",
+      "Figma"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "47",
+    "name": "Patel Om Sandipbhai",
+    "company": "Xavoc Technocrats Pvt. Ltd.",
+    "role": "Project Intern at Xavoc Technocrats Pvt. Ltd.",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/om-patel-311083232",
+    "skills": [
+      "React",
+      "Node.js"
+    ],
+    "branch": "",
+    "graduationYear": 2024,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "48",
+    "name": "Rushi Prajapati",
+    "company": "Sahana System Limited",
+    "role": "Al Technology - Delivery & Support Engineer at Sahana System Limited",
+    "country": "New York",
+    "city": "New York",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "linkedin": "https://www.linkedin.com/in/rushi-prajapati12",
+    "skills": [
+      "Java",
+      "Python"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "49",
+    "name": "Gautam Patidar",
+    "company": "InfoSec Compliance Associate Consultant",
+    "role": "InfoSec Compliance Associate Consultant",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/gautam-patidar-86811b215",
+    "skills": [
+      "C++",
+      "React",
+      "Node.js"
+    ],
+    "branch": "",
+    "graduationYear": 2020,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "50",
+    "name": "Parth Panchal",
     "company": "",
     "role": "",
-    "linkedin": ""
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/parth-panchal-240024231",
+    "skills": [
+      "Machine Learning",
+      "AWS"
+    ],
+    "branch": "",
+    "graduationYear": 2021,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "51",
+    "name": "Ayush Nanda",
+    "company": "Project Intern, Xavoc Technocrats Pvt. Ltd.",
+    "role": "Project Intern, Xavoc Technocrats Pvt. Ltd.",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/aayush-nanda-a1082424a",
+    "skills": [
+      "Java",
+      "C++",
+      "Go"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "52",
+    "name": "Kenil Ramani",
+    "company": "QuantumBot",
+    "role": "AI Engineer at QuantumBot",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/kenilramani-3060hhm",
+    "skills": [
+      "Java",
+      "C++",
+      "Machine Learning"
+    ],
+    "branch": "",
+    "graduationYear": 2021,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "53",
+    "name": "Meet Suthar",
+    "company": "AI Technology - Delivery & Support Engineer @ Sahana System Limited",
+    "role": "AI Technology - Delivery & Support Engineer @ Sahana System Limited",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/meet-suthar-70838b215",
+    "skills": [
+      "Python",
+      "AWS"
+    ],
+    "branch": "",
+    "graduationYear": 2021,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "54",
+    "name": "Viraj Modi",
+    "company": "Dhirubhai Ambani Institute of Information and Communication Technology!",
+    "role": "Master of Science - Data Science at Dhirubhai Ambani Institute of Information and Communication Technology!",
+    "country": "India",
+    "city": "Gandhinagar",
+    "lat": 23.2156,
+    "lng": 72.6369,
+    "linkedin": "https://www.linkedin.com/in/virajmodi08",
+    "skills": [
+      "Machine Learning"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "55",
+    "name": "Aum Pandya",
+    "company": "Project Intern, Xavoc Technocrats Pvt. Ltd",
+    "role": "Project Intern, Xavoc Technocrats Pvt. Ltd",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/aumpandya",
+    "skills": [
+      "Machine Learning",
+      "Figma",
+      "AWS"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "56",
+    "name": "Rajeev Joshi",
+    "company": "Electromech Cloudtech Pvt. Ltd.",
+    "role": "Cloud Engineer TraineeCloud Engineer Trainee at Electromech Cloudtech Pvt. Ltd.",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/rajeev-joshi-7964b4221",
+    "skills": [
+      "React"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "57",
+    "name": "Chitt Bhavsar",
+    "company": "Nirma University",
+    "role": "Teaching Assistant at Nirma University",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/chitt-bhavsar",
+    "skills": [
+      "Python",
+      "Figma"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "58",
+    "name": "Nimit Desai",
+    "company": "Shaligram Infotech",
+    "role": "Junior Software Developer at Shaligram Infotech",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/desai-nimit-a83297189",
+    "skills": [
+      "React",
+      "Figma"
+    ],
+    "branch": "",
+    "graduationYear": 2020,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "59",
+    "name": "Dev Shinde",
+    "company": "IIITB",
+    "role": "Research Scholar at IIITB",
+    "country": "India",
+    "city": "Benguluru",
+    "lat": 12.9716,
+    "lng": 77.5946,
+    "linkedin": "https://www.linkedin.com/in/dev-shinde-3b422519b",
+    "skills": [
+      "C++",
+      "Data Science",
+      "AWS"
+    ],
+    "branch": "",
+    "graduationYear": 2024,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "60",
+    "name": "Mohd Mustufa Sama",
+    "company": "Infosys Springboard",
+    "role": "Artificial Intelligence Intern at Infosys Springboard",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/mohd-mustufa-sama-9a5453215",
+    "skills": [
+      "Data Science"
+    ],
+    "branch": "",
+    "graduationYear": 2024,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "61",
+    "name": "Gunja Shah",
+    "company": "Graduate Teaching Assistant,University of Colorado Denver Department of Bioengineering",
+    "role": "Graduate Teaching Assistant,University of Colorado Denver Department of Bioengineering",
+    "country": "United States",
+    "city": "United States",
+    "lat": 37.0902,
+    "lng": -95.7129,
+    "linkedin": "https://www.linkedin.com/in/gunjashah",
+    "skills": [
+      "React",
+      "Machine Learning",
+      "Java"
+    ],
+    "branch": "",
+    "graduationYear": 2022,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "62",
+    "name": "Mithil Mohite",
+    "company": "Apexon",
+    "role": "Associate Trainee at Apexon",
+    "country": "India",
+    "city": "Gujarat",
+    "lat": 22.2587,
+    "lng": 71.1924,
+    "linkedin": "https://www.linkedin.com/in/mithilmohite",
+    "skills": [
+      "C++",
+      "React",
+      "Figma"
+    ],
+    "branch": "",
+    "graduationYear": 2022,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "63",
+    "name": "Janvi Bhagchandani",
+    "company": "Electromech Cloudtech Pvt. Ltd.",
+    "role": "Cloud Engineer Trainee at Electromech Cloudtech Pvt. Ltd.",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/janvi-bhagchandani-b58853256",
+    "skills": [
+      "Java"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "64",
+    "name": "Dhvani Parmar",
+    "company": "Sahay Consultancy Group",
+    "role": "Business Analyst Intern at Sahay Consultancy Group",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/dhvani-parmar-136a4b262",
+    "skills": [
+      "React",
+      "Python"
+    ],
+    "branch": "",
+    "graduationYear": 2023,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "65",
+    "name": "Amman Chopadiya",
+    "company": "Electromech Cloudtech Pvt. Ltd.",
+    "role": "Cloud Engineer Trainee at Electromech Cloudtech Pvt. Ltd.",
+    "country": "UK",
+    "city": "England",
+    "lat": 52.3555,
+    "lng": -1.1743,
+    "linkedin": "https://www.linkedin.com/in/mohammedamman-chopadiya",
+    "skills": [
+      "React",
+      "C++"
+    ],
+    "branch": "",
+    "graduationYear": 2024,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "66",
+    "name": "Deep Nakrani",
+    "company": "S M Techno Consultants Pvt. Ltd.",
+    "role": "Data Analyst at S M Techno Consultants Pvt. Ltd.",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/deep-nakrani-5a803a251",
+    "skills": [
+      "C++",
+      "Figma"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "67",
+    "name": "Snigdha Joshi",
+    "company": "GSSSB - Gujarat Subordinate Service Selection Board",
+    "role": "UI/UX Designer at GSSSB - Gujarat Subordinate Service Selection Board",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/snigdha-joshi-20a476253",
+    "skills": [
+      "Go",
+      "React"
+    ],
+    "branch": "",
+    "graduationYear": 2022,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "68",
+    "name": "Prashant Kumbhare",
+    "company": "Spick Technologies",
+    "role": "Software Developer at Spick Technologies",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/prashant-kumbhare-250589271",
+    "skills": [
+      "Node.js",
+      "Data Science",
+      "AWS"
+    ],
+    "branch": "",
+    "graduationYear": 2021,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "69",
+    "name": "Vimarsh Tiwari",
+    "company": "Product Designer, All Event",
+    "role": "Product Designer, All Event",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/vimarsh-tiwari/",
+    "skills": [
+      "Figma",
+      "Node.js"
+    ],
+    "branch": "",
+    "graduationYear": 2020,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "70",
+    "name": "Paxal Shah",
+    "company": "Staples Canada",
+    "role": "Product Manager at Staples Canada",
+    "country": "Canada",
+    "city": "Canada",
+    "lat": 43.9019833,
+    "lng": -79.268313,
+    "linkedin": "https://www.linkedin.com/in/pakshal-shah-83974b130",
+    "skills": [
+      "AWS",
+      "React",
+      "C++"
+    ],
+    "branch": "",
+    "graduationYear": 2024,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "71",
+    "name": "Aarchee gandhi",
+    "company": "ServiceNow",
+    "role": "Senior Software Engineer at ServiceNow",
+    "country": "India",
+    "city": "Benguluru",
+    "lat": 12.9767936,
+    "lng": 77.590082,
+    "linkedin": "https://www.linkedin.com/in/aarchigandhi",
+    "skills": [
+      "Figma"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "72",
+    "name": "Pruthva Trivedi",
+    "company": "KPMG India",
+    "role": "Consultant at KPMG India ",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/pruthva-trivedi-34228b159",
+    "skills": [
+      "Node.js",
+      "React"
+    ],
+    "branch": "",
+    "graduationYear": 2024,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "73",
+    "name": "Nishit Prajapati",
+    "company": "Co-Founder of Yunawise Techsolve LLP",
+    "role": "Co-Founder of Yunawise Techsolve LLP",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/nishith-prajapati-55387215b",
+    "skills": [
+      "AWS",
+      "Java"
+    ],
+    "branch": "",
+    "graduationYear": 2023,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "74",
+    "name": "Sagr Soni",
+    "company": "ALEPT CONSULTING PRIVATE LIMITED",
+    "role": "Senior Data Engineer at ALEPT CONSULTING PRIVATE LIMITED",
+    "country": "India",
+    "city": "Ahmedabad",
+    "lat": 23.0225,
+    "lng": 72.571389,
+    "linkedin": "https://www.linkedin.com/in/sagar-soni-b52399185",
+    "skills": [
+      "Java"
+    ],
+    "branch": "",
+    "graduationYear": 2025,
+    "mentorAvailable": false,
+    "profilePhoto": ""
+  },
+  {
+    "id": "75",
+    "name": "Shabnam Sandhi",
+    "company": "Microsoft",
+    "role": "Project Manager at Microsoft",
+    "country": "India",
+    "city": "Kuwait",
+    "lat": 29.2733964,
+    "lng": 47.4979476,
+    "linkedin": "https://www.linkedin.com/in/shabnam-sandhi",
+    "skills": [
+      "AWS"
+    ],
+    "branch": "",
+    "graduationYear": 2020,
+    "mentorAvailable": false,
+    "profilePhoto": ""
   }
 ]

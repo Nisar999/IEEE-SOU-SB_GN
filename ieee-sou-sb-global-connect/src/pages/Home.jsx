@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import GlobeView from '../components/GlobeView.jsx'
+import MapView from '../components/map/MapView.jsx'
 import HeaderPanel from '../components/HeaderPanel.jsx'
 import { loadAlumni } from '../services/alumniSource.js'
 
@@ -13,6 +13,7 @@ export default function Home() {
   const [search, setSearch] = useState('')
   const [debouncedSearch, setDebouncedSearch] = useState('')
   const [filter, setFilter] = useState({ country: '' })
+  const [selectedAlumni, setSelectedAlumni] = useState(null)
 
   // 1. Data Loading
   useEffect(() => {
@@ -40,6 +41,21 @@ export default function Home() {
     [alumni],
   )
 
+  const years = useMemo(
+    () => Array.from(new Set(alumni.map((a) => a.graduationYear).filter(Boolean))).sort((a,b) => a - b),
+    [alumni],
+  )
+
+  const skills = useMemo(() => {
+    const allSkills = new Set()
+    alumni.forEach(a => {
+      if (Array.isArray(a.skills)) {
+        a.skills.forEach(s => allSkills.add(s))
+      }
+    })
+    return Array.from(allSkills).sort()
+  }, [alumni])
+
   const filtered = useMemo(() => {
     const q = debouncedSearch.trim().toLowerCase()
     return alumni.filter((a) => {
@@ -50,15 +66,22 @@ export default function Home() {
         String(a.country || '').toLowerCase().includes(q)
 
       const matchesCountry = !filter.country || a.country === filter.country
+      const matchesYear = !filter.year || String(a.graduationYear) === String(filter.year)
+      const matchesSkill = !filter.skill || (Array.isArray(a.skills) && a.skills.includes(filter.skill))
 
-      return matchesSearch && matchesCountry
+      return matchesSearch && matchesCountry && matchesYear && matchesSkill
     })
   }, [alumni, filter, debouncedSearch])
 
   return (
     <div className="relative h-screen w-screen overflow-hidden bg-[#030712]">
       <div className="relative h-full w-full">
-        <GlobeView alumni={filtered} onIntroDone={() => setIntroDone(true)} />
+        <MapView 
+          alumni={filtered} 
+          onIntroDone={() => setIntroDone(true)} 
+          selectedAlumni={selectedAlumni}
+          onSelect={setSelectedAlumni}
+        />
 
         {introDone && (
           <HeaderPanel
@@ -68,9 +91,16 @@ export default function Home() {
             filter={filter}
             setFilter={setFilter}
             countries={countries}
+            years={years}
+            skills={skills}
             modulesOpen={modulesOpen}
             setModulesOpen={setModulesOpen}
             resultCount={filtered.length}
+            results={search.trim().length > 0 ? filtered.slice(0, 5) : []}
+            onResultClick={(a) => {
+              setSelectedAlumni(a)
+              setSearch('')
+            }}
           />
         )}
 
