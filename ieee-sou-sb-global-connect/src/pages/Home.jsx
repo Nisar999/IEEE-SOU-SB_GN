@@ -15,16 +15,36 @@ export default function Home() {
   const [filter, setFilter] = useState({ country: '' })
   const [selectedAlumni, setSelectedAlumni] = useState(null)
 
-  // 1. Data Loading
+  // 1. Data Loading + Polling
   useEffect(() => {
     let mounted = true
-    ;(async () => {
-      const data = await loadAlumni()
-      if (!mounted) return
-      setAlumni(Array.isArray(data) ? data : [])
-    })()
+    
+    const fetchData = async (isSilent = false) => {
+      try {
+        const data = await loadAlumni()
+        if (!mounted) return
+        
+        // Only update if data changed (simple length check or deep comparison could be added)
+        setAlumni(prev => {
+          if (JSON.stringify(prev) === JSON.stringify(data)) return prev
+          return Array.isArray(data) ? data : []
+        })
+      } catch (err) {
+        console.error("Polling error:", err)
+      }
+    }
+
+    // Initial load
+    fetchData()
+
+    // Polling every 30 seconds
+    const interval = setInterval(() => {
+      fetchData(true)
+    }, 30000)
+
     return () => {
       mounted = false
+      clearInterval(interval)
     }
   }, [])
 

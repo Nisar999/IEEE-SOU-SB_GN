@@ -20,16 +20,16 @@ function CustomDropdown({ label, value, onChange, options }) {
 
   return (
     <div className="relative" ref={dropdownRef}>
-      <div className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 shadow-glass backdrop-blur-glass">
-        <label className="block text-[10px] font-bold uppercase tracking-widest text-slate-500 mb-1">
+      <div className="rounded-2xl border border-white/10 bg-[#0D1117]/40 px-4 py-3 shadow-glass backdrop-blur-glass">
+        <label className="block text-[10px] font-bold uppercase tracking-widest text-[#C9D1D9]/40 mb-1">
           {label}
         </label>
         <button
           onClick={() => setIsOpen(!isOpen)}
-          className="flex w-full items-center justify-between text-sm font-medium text-slate-100 outline-none"
+          className="flex w-full items-center justify-between text-sm font-medium text-[#C9D1D9] outline-none"
         >
           <span className="truncate">{selectedOption.label}</span>
-          <ChevronDown className={`ml-2 h-4 w-4 text-slate-400 transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}`} />
+          <ChevronDown className={`ml-2 h-4 w-4 text-[#58A6FF]/60 transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}`} />
         </button>
       </div>
 
@@ -40,7 +40,7 @@ function CustomDropdown({ label, value, onChange, options }) {
             animate={{ opacity: 1, y: 4, scale: 1 }}
             exit={{ opacity: 0, y: -10, scale: 0.95 }}
             transition={{ duration: 0.2 }}
-            className="absolute z-[60] mt-2 w-full max-h-60 overflow-y-auto rounded-2xl border border-white/10 bg-[#0a0f1d]/90 shadow-2xl backdrop-blur-3xl custom-scrollbar"
+            className="absolute z-[60] mt-2 w-full max-h-60 overflow-y-auto rounded-2xl border border-white/10 bg-[#0D1117]/95 shadow-2xl backdrop-blur-3xl custom-scrollbar"
             onWheel={(e) => e.stopPropagation()}
           >
             <div className="py-2">
@@ -51,12 +51,12 @@ function CustomDropdown({ label, value, onChange, options }) {
                     onChange(o.value)
                     setIsOpen(false)
                   }}
-                  className={`flex w-full items-center justify-between px-4 py-2 text-sm transition-colors hover:bg-white/5 ${
-                    o.value === value ? 'bg-white/10 text-white font-semibold' : 'text-slate-300'
+                  className={`flex w-full items-center justify-between px-4 py-2.5 text-sm transition-colors hover:bg-white/5 ${
+                    o.value === value ? 'bg-[#58A6FF]/10 text-[#58A6FF] font-semibold' : 'text-[#C9D1D9]/70'
                   }`}
                 >
                   <span className="truncate">{o.label}</span>
-                  {o.value === value && <Check className="h-4 w-4 text-ieee-blue" />}
+                  {o.value === value && <Check className="h-4 w-4 text-[#58A6FF]" />}
                 </button>
               ))}
             </div>

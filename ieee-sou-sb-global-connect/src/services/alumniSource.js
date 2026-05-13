@@ -1,6 +1,6 @@
-import { collection, getDocs } from 'firebase/firestore'
-import { db } from './firebase'
+import { fetchFromSheets } from './sheetsApi'
 import alumniData from '../data/alumni.json'
+import { standardizeCountry } from '../utils/countries'
 
 function cleanStr(v) {
   if (v === null || v === undefined) return ''
@@ -8,19 +8,19 @@ function cleanStr(v) {
   return s.toLowerCase() === 'nan' ? '' : s
 }
 
-export async function loadAlumni() {
+export async function loadAlumni(includeHidden = false) {
   let raw = []
-  
+
   try {
-    const querySnapshot = await getDocs(collection(db, 'global_alumni'))
-    if (!querySnapshot.empty) {
-      raw = querySnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() }))
-      console.log(`[alumniSource] loaded ${raw.length} alumni from Firebase`)
+    const data = await fetchFromSheets()
+    if (data && Array.isArray(data)) {
+      raw = data
+      console.log(`[alumniSource] loaded ${raw.length} alumni from Google Sheets`)
     } else {
-      throw new Error('Firebase collection empty')
+      throw new Error('Google Sheets response empty or invalid')
     }
   } catch (error) {
-    console.warn('[alumniSource] Firebase load failed, falling back to local JSON.', error)
+    console.warn('[alumniSource] Google Sheets load failed, falling back to local JSON.', error)
     raw = Array.isArray(alumniData) ? alumniData : []
   }
 
@@ -36,22 +36,20 @@ export async function loadAlumni() {
         ? null
         : Number(a.graduationYear),
     branch: cleanStr(a.branch),
-    country: cleanStr(a.country),
+    country: standardizeCountry(a.country) || cleanStr(a.country),
     city: cleanStr(a.city),
     lat: Number(a.lat),
     lng: Number(a.lng),
     linkedin: cleanStr(a.linkedin),
-    skills: Array.isArray(a.skills)
-      ? a.skills
-      : typeof a.skills === 'string'
-        ? (() => { try { return JSON.parse(a.skills) } catch { return [] } })()
-        : [],
-    mentorAvailable: Boolean(a.mentorAvailable),
+    isHidden: Boolean(a.isHidden),
+    location: cleanStr(a.location)
   }))
+
+  let filteredCleaned = includeHidden ? cleaned : cleaned.filter(a => !a.isHidden)
 
   // Apply coordinate jitter for stacked markers
   const grouped = {}
-  cleaned.forEach(a => {
+  filteredCleaned.forEach(a => {
     const key = `${a.lat},${a.lng}`
     if (!grouped[key]) grouped[key] = []
     grouped[key].push(a)
@@ -70,7 +68,7 @@ export async function loadAlumni() {
     }
   })
 
-  console.log(`[alumniSource] processed ${cleaned.length} alumni records`)
-  return cleaned
+  console.log(`[alumniSource] processed ${filteredCleaned.length} alumni records`)
+  return filteredCleaned
 }
 

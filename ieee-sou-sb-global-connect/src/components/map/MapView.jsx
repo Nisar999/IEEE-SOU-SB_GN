@@ -37,21 +37,23 @@ const AlumniMarker = React.memo(({ a, index, isSelected, isHovered, phase, onSel
 
   const delay = Math.min(index * 0.05, 2)
   const leaveTimerRef = useRef(null)
-  const [isPopupHovered, setIsPopupHovered] = useState(false)
+  const [isLocallyHovered, setIsLocallyHovered] = useState(false)
 
   const handleMouseEnter = () => {
     if (leaveTimerRef.current) {
       clearTimeout(leaveTimerRef.current)
       leaveTimerRef.current = null
     }
+    setIsLocallyHovered(true)
     if (phase === 'interactive') onHover(a)
   }
 
   const handleMouseLeave = () => {
     if (leaveTimerRef.current) clearTimeout(leaveTimerRef.current)
     leaveTimerRef.current = setTimeout(() => {
+      setIsLocallyHovered(false)
       onClearHover(a.id)
-    }, 1200) // Increased grace period for more stable transition
+    }, 600) // Generous grace period for moving to popup
   }
 
   const handlePopupEnter = () => {
@@ -59,19 +61,19 @@ const AlumniMarker = React.memo(({ a, index, isSelected, isHovered, phase, onSel
       clearTimeout(leaveTimerRef.current)
       leaveTimerRef.current = null
     }
-    setIsPopupHovered(true)
+    setIsLocallyHovered(true)
   }
 
   const handlePopupLeave = () => {
     if (leaveTimerRef.current) clearTimeout(leaveTimerRef.current)
     leaveTimerRef.current = setTimeout(() => {
+      setIsLocallyHovered(false)
       onClearHover(a.id)
-      setIsPopupHovered(false)
-    }, 1200)
+    }, 600)
   }
 
-  // Show popup if hovered (dot or popup itself) AND not currently showing the full card
-  const showPopup = (isHovered || isPopupHovered) && !isSelected
+  // Show popup if globally hovered OR locally hovered (including grace period)
+  const showPopup = (isHovered || isLocallyHovered) && !isSelected
 
   return (
     <MapMarker
@@ -80,13 +82,14 @@ const AlumniMarker = React.memo(({ a, index, isSelected, isHovered, phase, onSel
       showPopup={showPopup}
       setShowPopup={() => { }} // Managed by hover
       onClick={(e) => {
+        e.originalEvent?.stopPropagation()
         if (phase === 'interactive') {
           stopRotation()
           onSelect(a) // Restored click-to-open
           if (mapRef.current) {
             mapRef.current.flyTo({
               center: [lng, lat],
-              zoom: 8,
+              zoom: 15,
               duration: 1500,
               essential: true
             })
@@ -105,11 +108,11 @@ const AlumniMarker = React.memo(({ a, index, isSelected, isHovered, phase, onSel
           onMouseLeave={handleMouseLeave}
         >
           <div
-            className={`rounded-full border border-white/70 shadow-[0_0_12px_rgba(59,130,246,0.8)] transition-all duration-300 ${isSelected
+            className={`rounded-full border border-white/70 shadow-[0_0_12px_rgba(88,166,255,0.8)] transition-all duration-300 ${isSelected
               ? 'bg-white h-4 w-4 shadow-[0_0_20px_rgba(255,255,255,1)]'
               : isHovered
-                ? 'bg-[#00ffee] h-3 w-3 shadow-[0_0_15px_rgba(0,255,238,0.8)]'
-                : 'bg-[#3b82f6] h-1.5 w-1.5 opacity-80'
+                ? 'bg-[#58A6FF] h-3 w-3 shadow-[0_0_15px_rgba(88,166,255,0.8)]'
+                : 'bg-[#58A6FF]/60 h-1.5 w-1.5 opacity-80'
               }`}
           />
         </motion.div>
@@ -117,12 +120,12 @@ const AlumniMarker = React.memo(({ a, index, isSelected, isHovered, phase, onSel
       </MarkerContent>
 
       <MarkerPopup className="rich-popup w-72" offset={5}>
-        <div 
+        <div
           onMouseEnter={handlePopupEnter}
           onMouseLeave={handlePopupLeave}
           className="pb-2" // Create a transparent bridge at the bottom to catch cursor
         >
-          <div className="bg-[#0a192f]/95 backdrop-blur-md overflow-hidden rounded-xl border border-white/10 shadow-2xl">
+          <div className="bg-[#0D1117]/95 backdrop-blur-md overflow-hidden rounded-xl border border-white/10 shadow-2xl">
             <div className="relative h-28 overflow-hidden">
               {a.profilePhoto ? (
                 <img
@@ -131,32 +134,32 @@ const AlumniMarker = React.memo(({ a, index, isSelected, isHovered, phase, onSel
                   className="h-full w-full object-cover"
                 />
               ) : (
-                <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-[#0a192f] to-[#1e293b]">
+                <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-[#0D1117] to-[#1e293b]">
                   <span className="text-3xl font-bold text-white/20">
                     {a.name.charAt(0)}
                   </span>
                 </div>
               )}
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0a192f] via-[#0a192f]/40 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0D1117] via-[#0D1117]/40 to-transparent" />
             </div>
 
             <div className="space-y-3 p-4">
               <div>
-                <p className="text-[#00ffee] pb-0.5 text-[10px] font-bold tracking-widest uppercase">
+                <p className="text-[#58A6FF] pb-0.5 text-[10px] font-bold tracking-widest uppercase">
                   Class of {a.graduationYear} • {a.branch}
                 </p>
-                <h3 className="text-lg font-bold text-white leading-tight">
+                <h3 className="text-lg font-bold text-[#C9D1D9] leading-tight">
                   {a.name}
                 </h3>
               </div>
 
               <div className="space-y-1.5">
-                <div className="flex items-center gap-2 text-sm text-slate-300">
-                  <Building2 className="size-3.5 text-slate-500" />
+                <div className="flex items-center gap-2 text-sm text-[#C9D1D9]/80">
+                  <Building2 className="size-3.5 text-[#C9D1D9]/40" />
                   <span className="truncate">{a.role} at {a.company}</span>
                 </div>
-                <div className="flex items-center gap-2 text-sm text-slate-300">
-                  <MapPin className="size-3.5 text-slate-500" />
+                <div className="flex items-center gap-2 text-sm text-[#C9D1D9]/80">
+                  <MapPin className="size-3.5 text-[#C9D1D9]/40" />
                   <span>{a.city ? `${a.city}, ` : ''}{a.country}</span>
                 </div>
               </div>
@@ -164,7 +167,7 @@ const AlumniMarker = React.memo(({ a, index, isSelected, isHovered, phase, onSel
               <div className="flex gap-2 pt-2">
                 <Button
                   size="sm"
-                  className="flex-1 bg-[#3b82f6] hover:bg-[#2563eb] text-white border-none"
+                  className="flex-1 bg-[#58A6FF] hover:bg-[#58A6FF]/90 text-[#0D1117] font-bold border-none"
                   onClick={(e) => {
                     e.stopPropagation()
                     onSelect(a)
@@ -194,9 +197,9 @@ const AlumniMarker = React.memo(({ a, index, isSelected, isHovered, phase, onSel
   )
 })
 
-export default function MapView({ 
-  alumni = [], 
-  onIntroDone, 
+export default function MapView({
+  alumni = [],
+  onIntroDone,
   selectedAlumni: externalSelectedAlumni,
   onSelect: externalOnSelect
 }) {
@@ -204,13 +207,21 @@ export default function MapView({
   const [selectedAlumni, setSelectedAlumni] = useState(externalSelectedAlumni || null)
   const selectedAlumniRef = useRef(externalSelectedAlumni || null) // Mirror ref to avoid stale closures
   const [hoveredAlumni, setHoveredAlumni] = useState(null)
+  const hoveredAlumniRef = useRef(null)
 
   const onHover = useCallback((a) => {
     setHoveredAlumni(a)
+    hoveredAlumniRef.current = a
   }, [])
 
   const onClearHover = useCallback((id) => {
-    setHoveredAlumni(prev => prev?.id === id ? null : prev)
+    setHoveredAlumni(prev => {
+      if (prev?.id === id) {
+        hoveredAlumniRef.current = null
+        return null
+      }
+      return prev
+    })
   }, [])
 
   // Cinematic phases — tracked both as state (for rendering) and ref (for animation callbacks)
@@ -227,6 +238,7 @@ export default function MapView({
   const isIdleRef = useRef(false)
   const idleTimerRef = useRef(null)
   const lastRotationTimeRef = useRef(0)
+  const userPausedRotationRef = useRef(false)
 
   const setPhaseSync = useCallback((p) => {
     phaseRef.current = p
@@ -250,8 +262,8 @@ export default function MapView({
       setPhaseSync('rotating')
       map.flyTo({
         center: SOU_COORDS,
-        zoom: 2.2,
-        pitch: 45,
+        zoom: 1.8,
+        pitch: 35,
         bearing: 0,
         speed: 0.25,
         curve: 1.2,
@@ -293,28 +305,30 @@ export default function MapView({
   // ─── 2. Rotation Engine (pure ref-based, no React state) ──────────────────
   const startRotation = useCallback(() => {
     isIdleRef.current = true
-    lastRotationTimeRef.current = 0
+    lastRotationTimeRef.current = performance.now()
 
     const tick = (time) => {
       rotationFrameRef.current = requestAnimationFrame(tick)
 
       if (!isIdleRef.current || !mapRef.current) return
       const map = mapRef.current.getMap()
-      if (!map || map.isDragging()) {
-        lastRotationTimeRef.current = 0
-        return
-      }
-
-      if (lastRotationTimeRef.current === 0) {
+      if (!map || map.isDragging() || map.isZooming() || selectedAlumniRef.current || hoveredAlumniRef.current) {
         lastRotationTimeRef.current = time
         return
       }
 
       const dt = time - lastRotationTimeRef.current
-      if (dt > 0) {
+      if (dt > 10) { // Limit framerate to avoid tiny floating point updates
         const center = map.getCenter()
-        const newLng = center.lng - (360 / 120000) * dt // 1 full rotation per 120s
-        map.setCenter([newLng, center.lat])
+        // Rotate left to right (longitude increases)
+        // 1 full rotation per 60 seconds (60000 ms)
+        let newLng = center.lng + (360 / 60000) * dt
+
+        // Wrap longitude to prevent hitting the edge when renderWorldCopies=false
+        if (newLng > 180) newLng -= 360
+        if (newLng < -180) newLng += 360
+
+        map.jumpTo({ center: [newLng, center.lat] })
         lastRotationTimeRef.current = time
       }
     }
@@ -338,13 +352,15 @@ export default function MapView({
 
   // ─── 3. Idle Detection ────────────────────────────────────────────────────
   const resetIdleTimer = useCallback(() => {
+    if (userPausedRotationRef.current || selectedAlumniRef.current) return
+
     stopRotation()
     if (idleTimerRef.current) clearTimeout(idleTimerRef.current)
+
     if (phaseRef.current === 'interactive') {
       idleTimerRef.current = setTimeout(() => {
-        // Use ref (not state) to avoid stale closure
-        if (!selectedAlumniRef.current) startRotation()
-      }, 2000)
+        if (!selectedAlumniRef.current && !userPausedRotationRef.current) startRotation()
+      }, 1500) // 1.5s delay after explicit interaction
     }
   }, [stopRotation, startRotation])
 
@@ -380,34 +396,109 @@ export default function MapView({
     setSelectedArcId(selectedAlumni?.id || null)
   }, [selectedAlumni])
 
-  // Animate selected arc highlight via imperative paint (only color & width, not opacity)
+  // Animate selected arc highlight via imperative paint
   useEffect(() => {
     try {
       const map = mapRef.current?.getMap()
       if (!map || !map.getLayer('arcs-layer')) return
       const selectedId = selectedAlumni?.id || '__none__'
-      map.setPaintProperty('arcs-layer', 'line-color', [
-        'case', ['==', ['get', 'id'], selectedId], '#00ffee', '#3b82f6',
-      ])
-      map.setPaintProperty('arcs-layer', 'line-width', [
-        'case', ['==', ['get', 'id'], selectedId], 2.5, 1.2,
-      ])
+
+      // When selected, use solid white highlight. 
+      // When not selected, we revert to the gradient (gradient is defined by line-gradient)
+      // Note: line-gradient takes precedence if defined. 
+      // To show the solid white, we can adjust the opacity or gradient itself.
+      // For now let's just sync the base colors to the new palette.
+
+      if (map.getLayer('arcs-glow-layer')) {
+        map.setPaintProperty('arcs-glow-layer', 'line-color', [
+          'case', ['==', ['get', 'id'], selectedId], '#ffffff', '#58A6FF',
+        ])
+        map.setPaintProperty('arcs-glow-layer', 'line-width', [
+          'case', ['==', ['get', 'id'], selectedId], 8, 4,
+        ])
+      }
     } catch (_) { /* safe to ignore */ }
   }, [selectedAlumni])
 
-  // ─── 5. Arcs GeoJSON ──────────────────────────────────────────────────────
+  // ─── 5. Arcs GeoJSON (MapArc style Bezier Curves) ──────────────────────────
+  const generateBezierArc = useCallback((start, end, id, numPoints = 60) => {
+    let [x1, y1] = start
+    let [x2, y2] = end
+    
+    // Deterministic random based on ID for visual consistency
+    const seed = id ? id.split('').reduce((acc, char) => acc + char.charCodeAt(0), 0) : 0
+    const random = (offset) => {
+      const x = Math.sin(seed + offset) * 10000
+      return x - Math.floor(x)
+    }
+
+    // Handle antimeridian wrapping with 40% "Long Way" logic
+    let dx = x2 - x1
+    const shortestX2 = dx > 180 ? x2 - 360 : (dx < -180 ? x2 + 360 : x2)
+    
+    // 40% chance to take the long path around the globe
+    const goLongWay = random(5) < 0.4
+    if (goLongWay) {
+      // Force the long path by adding/subtracting 360 in the opposite direction of the shortest path
+      x2 = shortestX2 > x1 ? shortestX2 - 360 : shortestX2 + 360
+    } else {
+      x2 = shortestX2
+    }
+    dx = x2 - x1
+
+    const dy = y2 - y1
+    const dist = Math.sqrt(dx * dx + dy * dy)
+
+    const mx = (x1 + x2) / 2
+    const my = (y1 + y2) / 2
+
+    // Variation 1: Curved height (subtle scattering)
+    // Range: 0.2 to 0.6 (default was 0.35)
+    const curvature = 0.2 + (random(1) * 0.4)
+    const h = dist * curvature
+    
+    // Variation 2: Shift the peak along the line significantly
+    // Range: -25% to +25% of the midpoint
+    const peakShift = (random(2) - 0.5) * 0.5
+    const peakX = mx + dx * peakShift
+    const peakY = my + dy * peakShift
+
+    const angle = Math.atan2(dy, dx)
+
+    // Variation 3: Perturb the control point angle
+    // Range: +/- 15 degrees
+    const angleOffset = (random(3) - 0.5) * (Math.PI / 6)
+    
+    // Variation 4: Flip direction!
+    // Randomly choose between left-hand and right-hand curve
+    const flip = random(4) > 0.5 ? 1 : -1
+    
+    const cx = peakX + h * Math.cos(angle + (flip * Math.PI / 2) + angleOffset)
+    const cy = peakY + h * Math.sin(angle + (flip * Math.PI / 2) + angleOffset)
+
+    const points = []
+    for (let i = 0; i <= numPoints; i++) {
+      const t = i / numPoints
+      const px = Math.pow(1 - t, 2) * x1 + 2 * (1 - t) * t * cx + Math.pow(t, 2) * x2
+      const py = Math.pow(1 - t, 2) * y1 + 2 * (1 - t) * t * cy + Math.pow(t, 2) * y2
+      points.push([px, py])
+    }
+
+    return { type: 'LineString', coordinates: points }
+  }, [])
+
   const arcsGeoJSON = useMemo(() => {
     const features = alumni.slice(0, 75).map((a) => {
       const lng = Number(a.lng) || 0
       const lat = Number(a.lat) || 0
       if (lng === 0 && lat === 0) return null
       try {
-        const route = greatCircle(SOU_COORDS, [lng, lat], { npoints: 100 })
-        return { type: 'Feature', properties: { id: a.id }, geometry: route.geometry }
+        const geometry = generateBezierArc(SOU_COORDS, [lng, lat], a.id)
+        return { type: 'Feature', properties: { id: a.id }, geometry }
       } catch (_) { return null }
     }).filter(Boolean)
     return { type: 'FeatureCollection', features }
-  }, [alumni])
+  }, [alumni, generateBezierArc])
 
   // ─── 6. Interactions ──────────────────────────────────────────────────────
   const handleSelect = useCallback((a) => {
@@ -416,8 +507,8 @@ export default function MapView({
       setSelectedAlumni(null)
       mapRef.current?.getMap()?.flyTo({
         center: SOU_COORDS,
-        zoom: 2.2,
-        pitch: 45,
+        zoom: 1.8,
+        pitch: 35,
         speed: 1.2,
         curve: 1.2,
         easing: (t) => t * (2 - t),
@@ -425,17 +516,19 @@ export default function MapView({
       // Resume rotation after closing card
       if (idleTimerRef.current) clearTimeout(idleTimerRef.current)
       if (phaseRef.current === 'interactive') {
+        userPausedRotationRef.current = false
         idleTimerRef.current = setTimeout(() => startRotation(), 2000)
       }
     } else {
       selectedAlumniRef.current = a
       setSelectedAlumni(a)
+      userPausedRotationRef.current = true
       stopRotation() // Pause rotation when viewing a card
       const lng = Number(a.lng) || 0
       const lat = Number(a.lat) || 0
       mapRef.current?.getMap()?.flyTo({
         center: [lng, lat],
-        zoom: 8,
+        zoom: 15,
         pitch: 50,
         bearing: 15,
         speed: 1.2,
@@ -444,7 +537,7 @@ export default function MapView({
         easing: (t) => t * (2 - t),
       })
     }
-    
+
     if (externalOnSelect) {
       externalOnSelect(a)
     }
@@ -457,9 +550,19 @@ export default function MapView({
     }
   }, [externalSelectedAlumni, handleSelect, selectedAlumni?.id])
 
-  const handleMapClick = useCallback(() => {
-    if (selectedAlumni) handleSelect(null)
-  }, [selectedAlumni, handleSelect])
+  const handleMapClick = useCallback((e) => {
+    if (selectedAlumni) {
+      handleSelect(null)
+    } else {
+      userPausedRotationRef.current = !userPausedRotationRef.current
+      if (userPausedRotationRef.current) {
+        stopRotation()
+        if (idleTimerRef.current) clearTimeout(idleTimerRef.current)
+      } else {
+        startRotation()
+      }
+    }
+  }, [selectedAlumni, handleSelect, stopRotation, startRotation])
 
   // ─── 7. Markers ───────────────────────────────────────────────────────────
   const markers = useMemo(() => {
@@ -485,8 +588,7 @@ export default function MapView({
   // ─── 8. Render ────────────────────────────────────────────────────────────
   return (
     <div
-      className="absolute inset-0 bg-[#030712] overflow-hidden"
-      onMouseMove={resetIdleTimer}
+      className="absolute inset-0 bg-[#0D1117] overflow-hidden"
       onTouchStart={resetIdleTimer}
       onWheel={resetIdleTimer}
     >
@@ -532,18 +634,27 @@ export default function MapView({
         </div>
 
         {/* Ambient Cosmic Glows */}
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_30%,rgba(29,78,216,0.1)_0%,transparent_50%)]" />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_70%,rgba(147,51,234,0.08)_0%,transparent_50%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_30%,rgba(88,166,255,0.1)_0%,transparent_50%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_70%,rgba(88,166,255,0.08)_0%,transparent_50%)]" />
+
+        {/* Atmospheric Glow Behind Globe */}
+        <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+          <div className="h-[70vh] w-[70vh] rounded-full bg-[#58A6FF]/15 blur-[140px] animate-pulse" />
+          <div className="absolute h-[60vh] w-[60vh] rounded-full bg-[#58A6FF]/10 blur-[80px]" />
+        </div>
       </div>
       {/* Background Text — emerges from behind globe */}
       <div className="absolute inset-0 flex items-center justify-center overflow-hidden pointer-events-none select-none">
         <motion.div
           initial={{ y: 500, opacity: 0 }}
           animate={phase === 'interactive' || phase === 'revealing'
-            ? { y: -100, opacity: 0.3 }
+            ? { y: -145, opacity: 0.12 }
             : { y: 500, opacity: 0 }}
           transition={{ duration: 4, ease: [0.16, 1, 0.3, 1], delay: 1 }}
-          className="text-[12vw] font-black text-white tracking-tighter whitespace-nowrap"
+          className="text-[10vw] font-black text-white tracking-tighter whitespace-nowrap"
+          style={{
+            color: 'rgba(255,255,255,1)'
+          }}
         >
           GLOBAL CONNECT
         </motion.div>
@@ -561,52 +672,64 @@ export default function MapView({
         mapStyle={MAP_STYLE}
         style={{ width: '100%', height: '100%' }}
         onClick={handleMapClick}
-        onLoad={() => setMapLoaded(true)}
+        onMouseMove={(e) => {
+          resetIdleTimer();
+          const map = mapRef.current?.getMap();
+          if (map) {
+            const features = map.queryRenderedFeatures(e.point);
+            const hoveredLabel = features.find(f => f.layer.id.includes('label') || f.layer.id.includes('continent'));
+            map.getCanvas().style.cursor = hoveredLabel ? 'pointer' : '';
+          }
+        }}
+        onLoad={() => {
+          setMapLoaded(true);
+        }}
         minZoom={1}
         maxZoom={18}
         renderWorldCopies={false}
         projection="globe"
         attributionControl={false}
       >
-        <GeolocateControl 
-          position="bottom-right" 
-          style={{ 
-            backgroundColor: '#030712', 
+        <GeolocateControl
+          position="bottom-right"
+          style={{
+            backgroundColor: 'rgba(13, 17, 23, 0.4)',
             borderRadius: '12px',
             border: '1px solid rgba(255,255,255,0.1)',
-            padding: '4px'
+            padding: '4px',
+            backdropFilter: 'blur(12px)'
           }}
         />
-        
+
         {/* L-Shaped Navigation Controls at Bottom Left */}
         {/* L-Shaped Navigation Controls at Bottom Left */}
         <div className="absolute left-4 bottom-24 md:left-6 md:bottom-4 z-10 flex flex-col items-start gap-0">
           {/* Top segment: Reset */}
-          <div className="rounded-t-2xl border-t border-l border-r border-white/10 bg-[#030712]/40 shadow-2xl backdrop-blur-xl p-1 pb-0">
+          <div className="rounded-t-2xl border-t border-l border-r border-white/10 bg-[#0D1117]/40 shadow-2xl backdrop-blur-xl p-1 pb-0">
             <button
               onClick={() => handleSelect(null)}
               className="flex h-9 w-9 md:h-10 md:w-10 items-center justify-center rounded-xl transition-all hover:bg-white/5 active:scale-90 group"
               title="Reset View"
             >
-              <svg 
-                className="h-4 w-4 md:h-5 md:w-5 text-white/70 group-hover:text-white transition-colors" 
-                fill="none" 
-                viewBox="0 0 24 24" 
+              <svg
+                className="h-4 w-4 md:h-5 md:w-5 text-[#C9D1D9]/70 group-hover:text-white transition-colors"
+                fill="none"
+                viewBox="0 0 24 24"
                 stroke="currentColor"
               >
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
               </svg>
             </button>
           </div>
-          
+
           {/* Bottom segment: Zoom In & Out */}
-          <div className="flex items-center rounded-b-2xl rounded-tr-2xl border border-white/10 bg-[#030712]/40 shadow-2xl backdrop-blur-xl p-1 overflow-hidden">
+          <div className="flex items-center rounded-b-2xl rounded-tr-2xl border border-white/10 bg-[#0D1117]/40 shadow-2xl backdrop-blur-xl p-1 overflow-hidden">
             <button
               onClick={() => mapRef.current?.getMap()?.zoomIn()}
               className="flex h-9 w-9 md:h-10 md:w-10 items-center justify-center rounded-xl transition-colors hover:bg-white/5 active:scale-95"
               title="Zoom In"
             >
-              <svg className="h-4 w-4 md:h-5 md:w-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <svg className="h-4 w-4 md:h-5 md:w-5 text-[#C9D1D9]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
               </svg>
             </button>
@@ -616,7 +739,7 @@ export default function MapView({
               className="flex h-9 w-9 md:h-10 md:w-10 items-center justify-center rounded-xl transition-colors hover:bg-white/5 active:scale-95"
               title="Zoom Out"
             >
-              <svg className="h-4 w-4 md:h-5 md:w-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <svg className="h-4 w-4 md:h-5 md:w-5 text-[#C9D1D9]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M20 12H4" />
               </svg>
             </button>
@@ -624,15 +747,35 @@ export default function MapView({
         </div>
 
         {/* Arcs */}
-        <Source id="arcs" type="geojson" data={arcsGeoJSON}>
+        <Source id="arcs" type="geojson" data={arcsGeoJSON} lineMetrics={true}>
+          {/* Glowing Trail Layer */}
+          <Layer
+            id="arcs-glow-layer"
+            type="line"
+            paint={{
+              'line-color': '#58A6FF',
+              'line-width': 4,
+              'line-blur': 6,
+              'line-opacity': arcVisible ? 0.25 : 0,
+            }}
+          />
+          {/* Solid/Dashed Core Layer with Gradient */}
           <Layer
             id="arcs-layer"
             type="line"
             paint={{
-              'line-color': '#3b82f6',
-              'line-width': 1.2,
-              'line-opacity': arcVisible ? 0.5 : 0,
-              'line-dasharray': [2, 2],
+              'line-gradient': [
+                'interpolate',
+                ['linear'],
+                ['line-progress'],
+                0, 'rgba(88, 166, 255, 0)',
+                0.2, 'rgba(88, 166, 255, 0.3)',
+                0.5, '#58A6FF',
+                0.8, 'rgba(88, 166, 255, 0.3)',
+                1, 'rgba(88, 166, 255, 0)'
+              ],
+              'line-width': 1.5,
+              'line-opacity': arcVisible ? 0.8 : 0,
             }}
           />
         </Source>
